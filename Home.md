@@ -1,1 +1,1 @@
-Welcome to the Pocket-Minecraft-PHP wiki!
+Welcome to our wiki!
