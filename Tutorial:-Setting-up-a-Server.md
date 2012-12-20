@@ -1,5 +1,4 @@
 This Tutorial will explain how to Set Up the MCPE PHP Server in Windows, but you can run it manually from the Step 2
-_Made by Saber Mage_
 
 ## Requirements
 * [PHP](http://php.net/downloads.php) >= 5.3.3
