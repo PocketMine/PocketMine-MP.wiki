@@ -14,17 +14,17 @@ If you've everything listed above, you can jump to Step 2
 * Download the __MCPE PHP Automatic Installer__ (click links below to download)
  * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/MCPE-PHP.exe) _[[mirror](http://www.mediafire.com/?y6n1thny4p2mbne)]_ 16.5MB
  * [zip version](http://dl.dropbox.com/u/3030630/MCPE-PHP-Installer.zip) 25.4MB
-* Extract where do you want, and run _"install.cmd"_ doble-clicking it.
+* Extract where do you want, and run __"install.cmd"__ doble-clicking it.
 * It will install PHP dependencies and download the latest server source from Github
 
 ## Step 2
-* Run "start.cmd", or start "server.php" and "input.php" in different windows
+* Run __"start.cmd"_, or start _"server.php"_ and _"input.php"_ in different windows
 * The server starts and creates all default files
-* Close it typing "stop" in the Console
+* Close it typing _"stop"_ in the Console
 
 ## Step 3
 * Edit the server.properties to suit your needs
 
 
 ## Step Extra
-* If you want to update the server, you can run _"update.cmd"_ (or "install.cmd") and it will be updated with the latest version.
+* If you want to update the server, you can run __"update.cmd"__ (or _"install.cmd"_) and it will be updated with the latest version.
