@@ -18,7 +18,7 @@ If you've everything listed above, you can jump to Step 2
 * It will install PHP dependencies and download the latest server source from Github
 
 ## Step 2
-* Run __"start.cmd"_, or start _"server.php"_ and _"input.php"_ in different windows
+* Run __"start.cmd"__, or start _"server.php"_ and _"input.php"_ in different windows
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 
