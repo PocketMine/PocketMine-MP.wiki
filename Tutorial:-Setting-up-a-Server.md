@@ -12,7 +12,7 @@ If you've everything listed above, you can jump to Step 2
 
 ## Step 1
 * Download the __MCPE PHP Automatic Installer__ (click links below to download)
- * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/MCPE-PHP.exe) _[[mirror](http://www.mediafire.com/?y6n1thny4p2mbne)]_ 16.5MB
+ * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/MCPE-PHP.exe) _[[mirror](http://www.mediafire.com/download.php?xyqscuebyc8ece4)]_ 16.5MB
  * [zip version](http://dl.dropbox.com/u/3030630/MCPE-PHP-Installer.zip) 25.4MB
 * Extract where do you want, and run __"install.cmd"__ doble-clicking it.
 * It will install PHP dependencies and download the latest server source from Github
