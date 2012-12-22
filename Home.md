@@ -1,3 +1,3 @@
 Welcome to our wiki!
 
-Tutorial: https://github.com/shoghicp/Pocket-Minecraft-PHP/wiki/Tutorial:-Setting-up-a-Server
+Tutorial: https://github.com/shoghicp/PocketMine-MP/wiki/Tutorial:-Setting-up-a-Server
