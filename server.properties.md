@@ -1,0 +1,123 @@
+__server.properties__ is the file wich stores the settings for the Server.
+
+If you are going to edit server.properties it is important that you use the same structure as the original uses, although the order of the lines is arbitrary. The text before the equal sign is the key, which you shouldn't change. The text after the equal sign is the property's value, which you can edit. Lines that begin with # are comments - altering or removing these lines has no effect on the game.
+
+After changes are made to the server.properties file, the server must be restarted for them to take effect.
+
+
+## Default server.properties
+	#PocketMine-MP default server properties
+	server-name=A Minecraft Server
+	description=Server made using PocketMine-MP
+	motd=Welcome @username to this server!
+	invisible=false
+	port=19132
+	memory-limit=512M
+	last-update=false
+	white-list=false
+	debug=2
+	max-players=20
+	server-type=normal
+	time-per-second=20
+	gamemode=1
+	difficulty=1
+	seed=false
+	level-name=false
+	server-id=false
+	spawn=128.5;100;128.5
+
+## Server Properties
+
+### server-name
+* Default `A Minecraft Server`
+* Type __string__
+* This is the server name in the Server List
+
+### description
+* Default `Server made using PocketMine-MP`
+* Type __string__
+* Marquee shown in the Server List
+
+### motd
+* Default `Welcome @username to this server!`
+* Type __string__
+* Text that is sent to welcome a player
+
+### invisible
+* Default _false_
+* Type __boolean__
+* If _true_, the server won't be shown in Server List (but will send reply packets)
+
+### port
+* Default _19132_
+* Type __integer__
+* Port that the server will listen on. Note that the Client will only show servers on the range 19132-19135
+
+### memory-limit
+* Default _512M_
+* Type __integer__ (plus unit suffix)
+* Maximum memory that the server will allocate
+
+### last-update
+* Type __integer__
+* Used by the ServerAPI to check for updates
+
+### white-list
+* Default _false_
+* Type __boolean__
+* Enables or disables whitelisting
+
+### debug
+* Default _2_
+* Type __integer__ (0-3)
+* Level of verbosity of server console (0 => Errors, 1 => Normal, 2 => Debug, 3 => Internal)
+
+### max-players
+* Default _20_
+* Type __integer__
+* The maximum number of players that can play on the server at the same time
+
+### server-type
+* Default `normal`
+* Type __string__
+* Defines server type shown in server list. (normal, minecon)
+
+### time-per-second
+* Default _20_
+* Type __integer__
+* Time ticks per second, higher values will cause shorter day/night cycles
+
+### gamemode
+* Default _1_
+* Type __integer__ (0-1)
+* Defines the mode of gameplay, Survival 0, Creative 1. Only creative is "usable", survival mode is in development
+
+### difficulty
+* Default _1_
+* Type __integer__ (0-3)
+* Level of difficulty of the game, not working at the moment (Survival mode only)
+
+### generator-settings
+* Default _blank_
+* Type __string__
+* The settings used to customize the default world generation.
+
+### seed (could be removed!)
+* Default _false_
+* Type __integer__ [__boolean__]
+* World seed. If false, the server will create a new seed.
+
+### level-name
+* Default _false_
+* Type __string__ [__boolean__]
+* Current world folder name in data/maps/. If false, the server will create a new one using the Default generator
+
+### server-id
+* Default _false_
+* Type __integer__ [__boolean__]
+* Server ID. If false, the server will create a new one.
+
+### spawn (could be removed!)
+* Default 128.5;100;128.5
+* Type _List of **floats**_
+* Spawn used for new players. Structure: X;Y;Z
