@@ -101,6 +101,8 @@ After changes are made to the server.properties file, the server must be restart
 * Default _blank_
 * Type __string__
 * The settings used to customize the default world generation.
+* Example: `7;24;20x0;2x20;2x1;3x3;2;spawn-surface(24);spawn-radius(10);torches(1)`
+ * Bedrock, Sandstone, 20 X Air, 2 X Glass, 2 X Stone, 3 X Dirt, Grass, Set spawn-surface 24, Set spawn-radius 10, Set torches 1
 
 ### seed (could be removed!)
 * Default _false_
