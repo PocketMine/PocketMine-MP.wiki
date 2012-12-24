@@ -21,10 +21,8 @@ After changes are made to the server.properties file, the server must be restart
 	time-per-second=20
 	gamemode=1
 	difficulty=1
-	seed=false
 	level-name=false
 	server-id=false
-	spawn=128.5;100;128.5
 
 ## Server Properties
 
@@ -104,11 +102,6 @@ After changes are made to the server.properties file, the server must be restart
 * Example: `7;24;20x0;2x20;2x1;3x3;2;spawn-surface(24);spawn-radius(10);torches(1)`
  * Bedrock, Sandstone, 20 X Air, 2 X Glass, 2 X Stone, 3 X Dirt, Grass, Set spawn-surface 24, Set spawn-radius 10, Set torches 1
 
-### seed (could be removed!)
-* Default _false_
-* Type __integer__ [__boolean__]
-* World seed. If false, the server will create a new seed.
-
 ### level-name
 * Default _false_
 * Type __string__ [__boolean__]
@@ -119,7 +112,3 @@ After changes are made to the server.properties file, the server must be restart
 * Type __integer__ [__boolean__]
 * Server ID. If false, the server will create a new one.
 
-### spawn (could be removed!)
-* Default 128.5;100;128.5
-* Type _List of **floats**_
-* Spawn used for new players. Structure: X;Y;Z
