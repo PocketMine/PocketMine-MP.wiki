@@ -13,14 +13,18 @@ author=shoghicp
 class=ExamplePlugin
 */
 
-class ExamplePlugin{
+class ExamplePlugin implements Plugin{
 	private $api;
-	public function __construct($api, $server = false){
+	public function __construct(ServerAPI $api, $server = false){
 		$this->api = $api;
 	}
 	
 	public function init(){
 		$this->api->console->register("example", "Example command", array($this, "handleCommand"));
+	}
+	
+	public function __destruct(){
+	
 	}
 	
 	public function handleCommand($cmd, $arg){
@@ -68,14 +72,18 @@ The header is required. Here you'll define plugin information and loading proced
 
 ## Main Class
 ```
-class ExamplePlugin{
+class ExamplePlugin implements Plugin{
 	private $api;
-	public function __construct($api, $server = false){
+	public function __construct(ServerAPI $api, $server = false){
 		$this->api = $api;
 	}
 	
 	public function init(){
 		$this->api->console->register("example", "Example command", array($this, "handleCommand"));
+	}
+	
+	public function __destruct(){
+	
 	}
 	
 	public function handleCommand($cmd, $arg){
@@ -88,4 +96,4 @@ class ExamplePlugin{
 
 }
 ```
-The Main class is used to init the Plugin, and it's specified in the header. The class should have and __construct() method to catch the API object, and if specified, the Server object.
+The Main class is used to init the Plugin, and it's specified in the header. The class should implement the Plugin Interface
