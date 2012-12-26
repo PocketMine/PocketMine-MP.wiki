@@ -6,23 +6,28 @@ After changes are made to the server.properties file, the server must be restart
 
 
 ## Default server.properties
-	#PocketMine-MP default server properties
-	server-name=A Minecraft Server
-	description=Server made using PocketMine-MP
-	motd=Welcome @username to this server!
-	invisible=false
-	port=19132
-	memory-limit=512M
-	last-update=false
-	white-list=false
-	debug=2
-	max-players=20
-	server-type=normal
-	time-per-second=20
-	gamemode=1
-	difficulty=1
-	level-name=false
-	server-id=false
+```
+#PocketMine-MP default server properties
+server-name=A Minecraft Server
+description=Server made using PocketMine-MP
+motd=Welcome @username to this server!
+invisible=false
+port=19132
+memory-limit=512M
+last-update=false
+update-channel=stable
+white-list=false
+debug=2
+max-players=20
+server-type=normal
+time-per-second=20
+gamemode=1
+difficulty=1
+generator=
+generator-settings=
+level-name=false
+server-id=false
+```
 
 ## Server Properties
 
@@ -59,6 +64,11 @@ After changes are made to the server.properties file, the server must be restart
 ### last-update
 * Type __integer__
 * Used by the ServerAPI to check for updates
+
+### update-channel
+* Default `stable`
+* Type __string__
+* Type of the release you want to get notified. (stable, dev)
 
 ### white-list
 * Default _false_
@@ -116,4 +126,3 @@ After changes are made to the server.properties file, the server must be restart
 * Default _false_
 * Type __integer__ [__boolean__]
 * Server ID. If false, the server will create a new one.
-
