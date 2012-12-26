@@ -1,6 +1,8 @@
 In this place you'll find information about __PocketMine-MP__, and more useful things.
 
 
+### [FAQ: Frequently Asked Questions](wiki/Frequently-Asked-Questions)
+
 # Documentation
 * [Plugin Support](wiki/Plugin-Support)
 * The [ToDo list](blob/master/TODO.md), updated with the latest things to do.
