@@ -1,8 +1,9 @@
 In this place you'll find information about __PocketMine-MP__, and more useful things.
 
 
+### [Latest Stable Version](tags)
+
 ### [FAQ: Frequently Asked Questions](wiki/Frequently-Asked-Questions)
-### [PocketMine-MP Stable Versions](tags)
 
 # Documentation
 * [Plugin Support](wiki/Plugin-Support)
