@@ -1,4 +1,5 @@
 ## Alpha_1.0.1
+* Commit _[a7cc37ead6](../commit/a7cc37ead6c73c75b14357b82d84e0009cbd009f)_
 * Fixed [#18](../issues/18) plugins not getting loaded
 * Tree growing
 
