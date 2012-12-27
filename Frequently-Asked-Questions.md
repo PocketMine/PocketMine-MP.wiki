@@ -5,8 +5,17 @@
 
 ## How do I connect to the server?
 * If the server is running on a machine in the same network, you can join it directly.
-* If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check `[Third-Party Tools](wiki/Third-Party-Tools-and-Documentation)
+* If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check [Third-Party Tools](Third-Party-Tools-and-Documentation)
 
 ## When connecting to a server, it says "Outdated Client"!!
 * First cause: you've to update your Minecraft PE (currently 5.0.0)
 * Also, the server kicks you with this message (Mojang Limitation), so it could be because server white-listing / stop / etc...
+
+## How do I import a Pocket Edition World Save/Map?
+* Get the level.dat, entities.dat and chunks.dat and drop these into _data/maps/_
+* It will be imported at server start.
+* Then, modify the [server.properties](server.properties) so the server loads the new world
+
+## I see columns that get to the sky
+* This is a client-side bug. The rewrite of the chunk-sending algorithm would fix this.
+* It's only client-side, so re-connect or wait until it's fixed
