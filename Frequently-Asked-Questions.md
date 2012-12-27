@@ -1,5 +1,5 @@
 ### How do I install PHP? / How do I install this Server?
-* [Tutorial of Setting up the server](wiki/Tutorial:-Setting-up-a-Server)
+* [Tutorial of Setting up the server](Tutorial:-Setting-up-a-Server)
 * If you're a _Windows_ user, you've been lucky. An automated tool exists that does that for you.
 * If you're a *nix user, well, you can install the dependencies described in the same page and download yourself the code.
 
