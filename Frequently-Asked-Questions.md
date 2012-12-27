@@ -1,3 +1,8 @@
+### How do I install PHP? / How do I install this Server?
+* [Tutorial of Setting up the server](wiki/Tutorial:-Setting-up-a-Server)
+* If you're a _Windows_ user, you've been lucky. An automated tool exists that does that for you.
+* If you're a *nix user, well, you can install the dependencies described in the same page and download yourself the code.
+
 ### How do I connect to the server?
 * If the server is running on a machine in the same network, you can join it directly.
 * If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check `[Third-Party Tools](wiki/Third-Party-Tools-and-Documentation)
