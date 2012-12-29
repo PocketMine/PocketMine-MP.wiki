@@ -20,6 +20,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 * Random Sapling growth
 * Random Cactus growth
 * Random Sugarcane growth
+* Falling Sand / Gravel
 
 ## Beta (Survival)
 
