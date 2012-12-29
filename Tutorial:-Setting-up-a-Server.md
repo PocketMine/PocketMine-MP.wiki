@@ -13,7 +13,7 @@ If you've everything listed above, you can jump to Step 2
 
 ## Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
- * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?9o4wz2u9itttiof)]_ 19.3MB
+ * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?hwq3pra43731xsc)]_ 19.8MB
  * [zip version](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.zip) 26.1MB
 * Extract where do you want, and run __"install.cmd"__ doble-clicking it.
 * It will install PHP dependencies and download the latest server source from Github
