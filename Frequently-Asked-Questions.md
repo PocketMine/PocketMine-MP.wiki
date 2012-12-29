@@ -7,6 +7,11 @@
 * If the server is running on a machine in the same network, you can join it directly.
 * If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check [Third-Party Tools](Third-Party-Tools-and-Documentation)
 
+## Survival mode is incomplete! / I cannot pickup blocks!
+* The Alpha update was "Full Creative".
+* Survival mode will be implementated during the transition from Alpha to Beta
+* Check the [TODO](https://github.com/shoghicp/PocketMine-MP/blob/master/TODO.md) for more information
+
 ## When connecting to a server, it says "Outdated Client"!!
 * First cause: you've to update your Minecraft PE (currently 5.0.0)
 * Also, the server kicks you with this message (Mojang Limitation), so it could be because server white-listing / stop / etc...
