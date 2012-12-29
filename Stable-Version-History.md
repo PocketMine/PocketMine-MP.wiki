@@ -1,3 +1,8 @@
+## Alpha_1.0.2
+* Commit _[cacf14df81](../commit/cacf14df814313b8c29fd742c21377ffd1a5d4ca)_
+* Updated directory structure
+* Fixed a few bugs
+
 ## Alpha_1.0.1
 * Commit _[a7cc37ead6](../commit/a7cc37ead6c73c75b14357b82d84e0009cbd009f)_
 * Fixed [#18](../issues/18) plugins not getting loaded
