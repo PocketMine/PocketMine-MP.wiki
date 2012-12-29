@@ -1,6 +1,9 @@
 PocketMine-MP has a PluginAPI than enables developers to write __Plugins__ for the server. These plugins use PHP as its programming language, and have access to all the API's, or the Server methods itself (not recommended).
 _These plugins are loaded after the server starts._
 
+
+[Plugin Examples](Plugin-Examples)
+
 # A plugin Structure
 ```
 <?php
