@@ -15,7 +15,7 @@
 ## Survival mode is incomplete! / I cannot pickup blocks!
 * The Alpha update was "Full Creative".
 * Survival mode will be implementated during the transition from Alpha to Beta
-* Check the [TODO](https://github.com/shoghicp/PocketMine-MP/blob/master/TODO.md) for more information
+* Check the [TODO](./To-Do) for more information
 
 ## When connecting to a server, it says "Outdated Client"!!
 * First cause: you've to update your Minecraft PE (currently 5.0.0)
