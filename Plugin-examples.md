@@ -160,3 +160,65 @@ class SpawnChanger implements Plugin{
 
 }
 ```
+
+## TreeCapitator
+```
+<?php
+
+/*
+__PocketMine Plugin__
+name=TreeCapitator
+description=Break trees faster breaking the lowest trunk
+version=0.0.1
+author=shoghicp
+class=TreeCapitator
+*/
+
+
+class TreeCapitator implements Plugin{
+	private $api;
+	public function __construct(ServerAPI $api, $server = false){
+		$this->api = $api;
+	}
+	
+	public function init(){
+		$this->api->addHandler("player.block.break", array($this, "handle"), 2);
+	}
+	
+	public function __destruct(){
+	
+	}
+	
+	public function handle(&$data, $event){
+		switch($event){
+			case "player.block.break":
+				$block = $this->api->level->getBlock($data["x"], $data["y"], $data["z"]);
+				if($block[0] === 17){
+					$down = $this->api->level->getBlockFace($block, 0);
+					if($down[0] !== 17){
+						for($y = $block[2][1]; $y <= ($block[2][1] + 10); ++$y){
+							for($x = $block[2][0] - 4; $x <= ($block[2][0] + 4); ++$x){
+								for($z = $block[2][2] - 4; $z <= ($block[2][2] + 4); ++$z){
+									$b = $this->api->level->getBlock($x, $y, $z);
+									if($b[0] === 17 or $b[0] === 18){
+										$this->api->trigger("player.block.break", array(
+											"x" => $x,
+											"y" => $y,
+											"z" => $z,
+											"eid" => $data["eid"],
+										));	
+									}
+								}
+							}
+						}
+						$this->api->block->drop($block[2][0], $block[2][1], $block[2][2], $block[0], $block[1], $y - $block[2][1] + 1);
+						$this->api->trigger("server.chat", $this->api->player->getByEID($data["eid"])->username." used TreeCapitator");
+						return false;
+					}
+				}
+				break;
+		}
+	}
+
+}
+```
