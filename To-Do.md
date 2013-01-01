@@ -22,6 +22,9 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 * Random Sugarcane growth
 * Falling Sand / Gravel
 
+### Alpha 1.3
+* Multiworld Support
+
 ## Beta (Survival)
 
 - Mob spawning, item pick up
