@@ -24,6 +24,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 
 ### Alpha 1.3
 * Multiworld Support
+* TNT Igniting and explosions
 
 ## Beta (Survival)
 
