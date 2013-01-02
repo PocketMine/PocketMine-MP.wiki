@@ -2,6 +2,8 @@ PocketMine-MP has a PluginAPI than enables developers to write __Plugins__ for t
 _These plugins are loaded after the server starts._
 
 
+[How to install plugins (video)](http://www.youtube.com/watch?v=Jl0RFGBY2D0)
+
 [Plugin Examples](Plugin-Examples)
 
 # A plugin Structure
