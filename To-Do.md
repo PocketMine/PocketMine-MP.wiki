@@ -13,6 +13,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 ### Alpha 1.1
 * Threading
 * Chunk Sending enhancement
+* Individual block properties
 
 ### Alpha 1.2
 * Scheduled block updates for events like grow, grass spread
