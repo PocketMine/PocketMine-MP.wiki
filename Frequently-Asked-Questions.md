@@ -9,7 +9,7 @@
 * If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check [Third-Party Tools](Third-Party-Tools-and-Documentation)
 
 
-## Do I have to open ports? I've to configure port forwading?
+## Do I have to open ports? Do I have to configure port forwarding?
 * That depends on how do you want to use the server. If you want to use it in your local network (Wifi), you don't have to configure it.
 * Instead, if you want to publish this server on the internet, you've to do it. With this and with any kind of server. Check your router's manual or [search in Google](https://www.google.es/search?q=how+to+open+router+ports) how to do it.
 
