@@ -14,6 +14,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 * Threading
 * Chunk Sending enhancement
 * Individual block properties
+* Ban API
 
 ### Alpha 1.2
 * Scheduled block updates for events like grow, grass spread
