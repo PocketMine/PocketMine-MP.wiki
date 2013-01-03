@@ -4,6 +4,8 @@ _These plugins are loaded after the server starts._
 
 [How to install plugins (video)](http://www.youtube.com/watch?v=Jl0RFGBY2D0)
 
+###[Plugin Repository](http://shoghicp.github.com/PocketMine-MP/plugins.html)
+
 [Plugin Examples](Plugin-Examples)
 
 # A plugin Structure
