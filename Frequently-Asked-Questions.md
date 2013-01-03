@@ -34,3 +34,8 @@
 ## I see columns that get to the sky
 * This is a client-side bug. The rewrite of the chunk-sending algorithm would fix this.
 * It's only client-side, so re-connect or wait until it's fixed
+
+## How do I install Plugins?
+* Grab them from the [Plugin Repository](http://shoghicp.github.com/PocketMine-MP/plugins.html)
+* Drop the `*.php` files to the `plugins/` folder
+* Run the server
