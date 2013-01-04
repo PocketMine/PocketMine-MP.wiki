@@ -42,6 +42,8 @@ This tutorial will guide you through the PocketMine-Mp installation steps for Wi
 
 ## Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_
 
+* Note: The script uses APT-GET. You can modify it to be compatible with other distributions.
+
 ### Step 1
 * Download the Debian Automated Installer (needs APT) to the folder you want to install it
  * [PocketMine-MP_Installer.sh](https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh)
