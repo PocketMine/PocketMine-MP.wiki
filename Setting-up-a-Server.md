@@ -1,4 +1,3 @@
-
 ***
 
 __This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
@@ -13,7 +12,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * PHP binary directory in the PATH/$PATH env. variable _(if you want to use the async I/O feature)_
 * Recommended: _[GMP](http://php.net/manual/en/gmp.installation.php) extension enabled_
 
-## Windows
+## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
 ### Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
  * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?q0bfdil1d7noner)]_ 19.4MB
@@ -28,7 +27,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Close it typing _"stop"_ in the Console
 
 
-## Mac
+## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 ### Step 1
 * Download PocketMine-MP in the [Homepage](http://shoghicp.github.com/PocketMine-MP/) and extract it
@@ -43,7 +42,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Edit the server.properties to suit your needs
 
 
-## Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_
+## ![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_
 
 * Note: The script uses APT-GET. You can modify it to be compatible with other distributions.
 
@@ -65,6 +64,6 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Edit the server.properties to suit your needs
 
 
-## Other OS
+## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Other OS
 
 * You'll have to compile PHP with the dependencies listed above. Search in Google for Tutorials :(
