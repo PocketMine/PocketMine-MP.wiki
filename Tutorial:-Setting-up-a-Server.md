@@ -1,6 +1,4 @@
-This Tutorial will explain how to Set Up the MCPE PHP Server in Windows, but you can run it manually from the Step 2
-
-## Requirements _(skip these if you're using the Automatic Installer)_
+## Requirements __(skip these if you're using the Automatic Installer)__
 * [PHP](http://php.net/downloads.php) >= 5.3.3
  * _PHP 5.4.x is recommended_
 * [Socket](http://php.net/manual/en/sockets.installation.php) extension enabled _(by default)_
@@ -9,8 +7,6 @@ This Tutorial will explain how to Set Up the MCPE PHP Server in Windows, but you
 * [pthreads](https://github.com/krakjoe/pthreads) extension enabled
 * PHP binary directory in the PATH/$PATH env. variable _(if you want to use the async I/O feature)_
 * Recommended: _[GMP](http://php.net/manual/en/gmp.installation.php) extension enabled_
-
-If you've everything listed above, you can jump to Step 2
 
 ## Windows
 ### Step 1
