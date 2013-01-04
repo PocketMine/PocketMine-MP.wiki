@@ -8,9 +8,11 @@ This Tutorial will explain how to Set Up the MCPE PHP Server in Windows, but you
 * [cURL](http://php.net/manual/en/curl.installation.php) extension enabled
 * [pthreads](https://github.com/krakjoe/pthreads) extension enabled
 * PHP binary directory in the PATH/$PATH env. variable _(if you want to use the async I/O feature)_
+* Recommended: _[GMP](http://php.net/manual/en/gmp.installation.php) extension enabled_
 
 If you've everything listed above, you can jump to Step 2
 
+# Windows
 ## Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
  * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?q0bfdil1d7noner)]_ 19.4MB
@@ -20,12 +22,46 @@ If you've everything listed above, you can jump to Step 2
 
 ## Step 2
 * Run __"start.cmd"__, or start _"PocketMine-MP.php"_
-* The server starts and creates all default files
+* Close it typing _"stop"_ in the Console
+* Edit the server.properties to suit your needs
 * Close it typing _"stop"_ in the Console
 
+
+# Mac
+
+## Step 1
+* Download PocketMine-MP in the [Homepage](http://shoghicp.github.com/PocketMine-MP/) and extract it
+
+## Step 2
+* Open the Terminal and go to that folder
+
 ## Step 3
+* Type `php PocketMine-MP.php`
+* The server starts and creates all default files
+* Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
 
 
-## Step Extra
-* If you want to update the server, you can run __"update.cmd"__ (or _"install.cmd"_) and it will be updated with the latest version.
+# Debian
+
+## Step 1
+* Download the Debian Automated Installer (needs APT) to the folder you want to install it
+ * [PocketMine-MP_Installer.sh](https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh)
+ * `wget https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
+* Open the Terminal and go to that folder
+
+## Step 2
+* chmod 0755 the installer script (`chmod 0755 PocketMine-MP_Installer.sh`)
+* __Run it with root permissions__ (`sudo ./PocketMine-MP_Installer.sh` or `su -c ./PocketMine-MP_Installer.sh`)
+* Wait until the script downloads, compiles and installs everything
+
+## Step 3
+* Run `./start.sh`
+* The server starts and creates all default files
+* Close it typing _"stop"_ in the Console
+* Edit the server.properties to suit your needs
+
+
+# Other OS
+
+* You'll have to compile PHP with the dependencies listed above. Search in Google for Tutorials :(
