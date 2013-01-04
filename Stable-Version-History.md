@@ -1,3 +1,16 @@
+## Alpha_1.0.3
+* Commit _[ab0abfab1c](../commit/ab0abfab1c4c1e667aec0b3c985d0382eaa2bffa)_
+* Added install scripts for linux
+* World compression
+* Updated triggers to handle or dhandle API method (easier Plugin hooking)
+* Console API alias() method
+* Player hand distance check
+* "Fixed" MC protocol
+* Complete Console async I/O
+* More trees
+* Fixed fopen() error
+* Fixed block placing bugs
+
 ## Alpha_1.0.2
 * Commit _[cacf14df81](../commit/cacf14df814313b8c29fd742c21377ffd1a5d4ca)_
 * Updated directory structure
