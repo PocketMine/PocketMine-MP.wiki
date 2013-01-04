@@ -40,7 +40,7 @@ This tutorial will guide you through the PocketMine-Mp installation steps for Wi
 * Edit the server.properties to suit your needs
 
 
-## Debian
+## Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_
 
 ### Step 1
 * Download the Debian Automated Installer (needs APT) to the folder you want to install it
