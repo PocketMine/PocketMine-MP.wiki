@@ -1,5 +1,5 @@
 ## How do I install PHP? / How do I install this Server?
-* [Tutorial of Setting up the server](./Tutorial:-Setting-up-a-Server)
+* [Tutorial of Setting up the server](./Setting-up-a-Server)
 * If you're a _Windows_ user, you've been lucky. An automated tool exists that does that for you.
 * If you're a _Mac_ user, you can just open the Terminal, go to the PocketMine folder, and type `php PocketMine-MP.php`. You can also use the automated tool that it's on the Homepage. To use the latest development version, you'll have to compile pthreads
 * If you're a _*nix_ user, well, you can install the dependencies described in the same page and download yourself the code. If you're at Debian, you can download the Automated tool in the Homepage
