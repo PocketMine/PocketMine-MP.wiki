@@ -12,56 +12,56 @@ This Tutorial will explain how to Set Up the MCPE PHP Server in Windows, but you
 
 If you've everything listed above, you can jump to Step 2
 
-# Windows
-## Step 1
+## Windows
+### Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
  * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?q0bfdil1d7noner)]_ 19.4MB
  * [zip version](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.zip) 26.1MB
 * Extract where do you want, and run __"install.cmd"__ doble-clicking it.
 * It will install PHP dependencies and download the latest server source from Github
 
-## Step 2
+### Step 2
 * Run __"start.cmd"__, or start _"PocketMine-MP.php"_
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
 * Close it typing _"stop"_ in the Console
 
 
-# Mac
+## Mac
 
-## Step 1
+### Step 1
 * Download PocketMine-MP in the [Homepage](http://shoghicp.github.com/PocketMine-MP/) and extract it
 
-## Step 2
+### Step 2
 * Open the Terminal and go to that folder
 
-## Step 3
+### Step 3
 * Type `php PocketMine-MP.php`
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
 
 
-# Debian
+## Debian
 
-## Step 1
+### Step 1
 * Download the Debian Automated Installer (needs APT) to the folder you want to install it
  * [PocketMine-MP_Installer.sh](https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh)
  * `wget https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
 * Open the Terminal and go to that folder
 
-## Step 2
+### Step 2
 * chmod 0755 the installer script (`chmod 0755 PocketMine-MP_Installer.sh`)
 * __Run it with root permissions__ (`sudo ./PocketMine-MP_Installer.sh` or `su -c ./PocketMine-MP_Installer.sh`)
 * Wait until the script downloads, compiles and installs everything
 
-## Step 3
+### Step 3
 * Run `./start.sh`
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
 
 
-# Other OS
+## Other OS
 
 * You'll have to compile PHP with the dependencies listed above. Search in Google for Tutorials :(
