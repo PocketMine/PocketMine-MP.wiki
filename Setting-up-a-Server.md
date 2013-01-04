@@ -1,3 +1,5 @@
+This tutorial will guide you through the PocketMine-Mp installation steps for Windows, Mac and Linux
+
 ## Requirements __(skip these if you're using the Automatic Installer)__
 * [PHP](http://php.net/downloads.php) >= 5.3.3
  * _PHP 5.4.x is recommended_
