@@ -47,15 +47,16 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Note: The script uses APT-GET. You can modify it to be compatible with other distributions.
 
 ### Step 1
-* Download the Debian Automated Installer (needs APT) to the folder you want to install it
+* Download the Debian Automated Installer (needs APT) to the folder you want to install it.
  * [PocketMine-MP_Installer.sh](https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh)
  * `wget https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
-* Open the Terminal and go to that folder
+* Open the Terminal and go to that folder.
 
 ### Step 2
 * chmod 0755 the installer script (`chmod 0755 PocketMine-MP_Installer.sh`)
 * __Run it with root permissions__ (`sudo ./PocketMine-MP_Installer.sh` or `su -c ./PocketMine-MP_Installer.sh`)
-* Wait until the script downloads, compiles and installs everything
+* The script will install everything into a folder, without affecting your current installation.
+* Wait until the script downloads, compiles and installs everything.
 
 ### Step 3
 * Run `./start.sh`
