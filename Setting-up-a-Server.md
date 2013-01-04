@@ -36,7 +36,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Open the Terminal and go to that folder
 
 ### Step 3
-* Type `php PocketMine-MP.php`
+* Type `php PocketMine-MP.php` (or `./start.sh`)
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
