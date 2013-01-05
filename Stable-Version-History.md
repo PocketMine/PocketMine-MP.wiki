@@ -1,3 +1,12 @@
+
+## Alpha_1.0.4
+* Commit _[732ee755e8](../commit/732ee755e89aa5900b1bf117549c9e928664e30e)_
+* Item pickup
+* /give command
+* Improved world compression
+* Fixed client internal ID typo
+* Fixed sapling/flower placing
+
 ## Alpha_1.0.3
 * Commit _[ab0abfab1c](../commit/ab0abfab1c4c1e667aec0b3c985d0382eaa2bffa)_
 * Added install scripts for linux
