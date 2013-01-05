@@ -7,7 +7,6 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 ## Known Bugs
 - Players jerk sometimes
 - Some chunk columns doesn't get loaded
-- Players don't despawn
 - Players can often hear "echos" of their own block interactions' SFX (torch placed, block destroyed, etc. most noticeable when moving around as you place.)
 
 ### Alpha 1.1
@@ -32,7 +31,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 
 ## Beta (Survival)
 
-- Mob spawning, item pick up
+- Mob spawning
 - Mob behavior
 - Placing Paintings
 - Inventory loading and saving
