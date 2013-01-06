@@ -1,6 +1,10 @@
+## [Alpha_1.0.5](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.5)
+* Fixed item spawning
+* Fixed server crash at player death
+* Code cleanup
+* Entities events now returns an Entity Object
 
-## Alpha_1.0.4
-* Commit _[732ee755e8](../commit/732ee755e89aa5900b1bf117549c9e928664e30e)_
+## [Alpha_1.0.4](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.4)
 * Item pickup
 * /give command
 * Improved world compression
