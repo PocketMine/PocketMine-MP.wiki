@@ -1,4 +1,5 @@
 ## [Alpha_1.0.5](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.5)
+* Added version numeration & parsing
 * Fixed item spawning
 * Fixed server crash at player death
 * Code cleanup
