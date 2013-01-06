@@ -119,10 +119,15 @@ server-id=false
 
 ### level-name
 * Default _false_
-* Type __string__ (__boolean__)
+* Type __string__ ( __boolean__ )
 * Current world folder name in data/maps/. If false, the server will create a new one using the Default generator
 
 ### server-id
 * Default _false_
-* Type __integer__ (__boolean__)
+* Type __integer__ ( __boolean__ )
 * Server ID. If false, the server will create a new one.
+
+### upnp-forwading
+* Default _false_
+* Type __boolean__
+* _Only on Windows._ Activates UPnP automatic port forwading so external users can connect to your server.
