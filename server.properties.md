@@ -127,7 +127,7 @@ server-id=false
 * Type __integer__ ( __boolean__ )
 * Server ID. If false, the server will create a new one.
 
-### upnp-forwading
+### upnp-forwarding
 * Default _false_
 * Type __boolean__
-* _Only on Windows._ Activates UPnP automatic port forwading so external users can connect to your server.
+* _Only on Windows._ Activates UPnP automatic port forwarding so external users can connect to your server.
