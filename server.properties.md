@@ -2,8 +2,9 @@ __server.properties__ is the file wich stores the settings for the Server.
 
 If you are going to edit server.properties it is important that you use the same structure as the original uses, although the order of the lines is arbitrary. The text before the equal sign is the key, which you shouldn't change. The text after the equal sign is the property's value, which you can edit. Lines that begin with # are comments - altering or removing these lines has no effect on the game.
 
-After changes are made to the server.properties file, the server must be restarted for them to take effect.
 
+As of the Development release [19aa4bd5](https://github.com/shoghicp/PocketMine-MP/commit/19aa4bd5274445a6c90cea6e4644dacfa8f19d56), you can set those options through the command line.
+Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=on`
 
 ## Default server.properties
 ```
