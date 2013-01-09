@@ -42,9 +42,14 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Edit the server.properties to suit your needs
 
 
-## ![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_
+## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Linux
 
-* Note: The script uses APT-GET. You can modify it to be compatible with other distributions.
+
+
+### Step 0 - Dependencies
+* You'll have to install `gcc`, `make`, `automake`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
+
+* ![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install build-essentials automake autoconf make gcc-multilib gcc`
 
 ### Step 1
 * Download the Debian Automated Installer (needs APT) to the folder you want to install it.
@@ -54,7 +59,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 2
 * chmod 0755 the installer script (`chmod 0755 PocketMine-MP_Installer.sh`)
-* __Run it with root permissions__ (`sudo ./PocketMine-MP_Installer.sh` or `su -c ./PocketMine-MP_Installer.sh`)
+* Run it `./PocketMine-MP_Installer.sh`
 * The script will install everything into a folder, without affecting your current installation.
 * Wait until the script downloads, compiles and installs everything.
 
@@ -63,8 +68,3 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
-
-
-## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Other OS
-
-* You'll have to compile PHP with the dependencies listed above. Search in Google for Tutorials :(
