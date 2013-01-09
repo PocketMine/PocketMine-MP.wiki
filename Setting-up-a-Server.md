@@ -27,6 +27,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Close it typing _"stop"_ in the Console
 
 
+***
+
 ## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 ### Step 1
@@ -42,9 +44,9 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Edit the server.properties to suit your needs
 
 
+***
+
 ## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Linux
-
-
 
 ### Step 0 - Dependencies
 * You'll have to install `gcc`, `make`, `automake`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
