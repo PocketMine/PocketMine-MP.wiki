@@ -15,8 +15,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
 ### Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
- * [Self-extracting EXE](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?q0bfdil1d7noner)]_ 19.4MB
- * [zip version](http://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.zip) 26.1MB
+ * [Self-extracting EXE](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.exe) _[[mirror](http://www.mediafire.com/?q0bfdil1d7noner)]_ 19.4MB
+ * [zip version](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.zip) 26.1MB
 * Extract where do you want, and run __"install.cmd"__ doble-clicking it.
 * It will install PHP dependencies and download the latest server source from Github
 
@@ -48,8 +48,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 1
 * Download the Debian Automated Installer (needs APT) to the folder you want to install it.
- * [PocketMine-MP_Installer.sh](https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh)
- * `wget https://dl.dropbox.com/u/3030630/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
+ * [PocketMine-MP_Installer.sh](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh)
+ * `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
 * Open the Terminal and go to that folder.
 
 ### Step 2
