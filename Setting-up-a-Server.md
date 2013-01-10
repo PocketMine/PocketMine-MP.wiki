@@ -37,7 +37,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ### Step 2
 * Open the __Terminal__
 * Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf` `m4`
-* Install a packet using `sudo macports install PACKAGE`
+* Install a packet using `sudo ports install PACKAGE`
 
 ### Step 3
 * Do `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
