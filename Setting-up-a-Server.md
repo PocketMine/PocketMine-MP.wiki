@@ -32,7 +32,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 ### Step 1
-* Install [MacPorts](http://www.macports.org/
+* Install [MacPorts](http://www.macports.org/)
 
 ### Step 2
 * Open the __Terminal__
