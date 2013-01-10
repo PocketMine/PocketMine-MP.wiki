@@ -32,13 +32,19 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 ### Step 1
-* Download PocketMine-MP in the [Homepage](http://shoghicp.github.com/PocketMine-MP/) and extract it
+* Install [MacPorts](http://www.macports.org/
 
 ### Step 2
-* Open the Terminal and go to that folder
+* Open the __Terminal__
+* Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf`
+* Install a packet using `sudo macports install PACKAGE`
 
 ### Step 3
-* Type `php PocketMine-MP.php` (or `./start.sh`)
+* Do `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh && chmod 0755 PocketMine-MP_Installer.sh && ./PocketMine-MP_Installer.sh`
+* That should download PocketMine, compile PHP5 and configure it to run.
+
+### Step 4
+* Type `./start.sh`
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
