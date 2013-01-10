@@ -40,7 +40,9 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo macports install PACKAGE`
 
 ### Step 3
-* Do `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh && chmod 0755 PocketMine-MP_Installer.sh && ./PocketMine-MP_Installer.sh`
+* Do `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
+* Then `chmod 0755 PocketMine-MP_Installer.sh`
+* After that do `./PocketMine-MP_Installer.sh`
 * That should download PocketMine, compile PHP5 and configure it to run.
 
 ### Step 4
