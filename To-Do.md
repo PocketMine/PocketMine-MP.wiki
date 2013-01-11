@@ -39,3 +39,4 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 - Firing Arrows
 - Eating
 - Nether???
+- Time and Day/Night support.
