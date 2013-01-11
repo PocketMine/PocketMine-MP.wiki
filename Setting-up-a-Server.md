@@ -39,7 +39,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
-* Do `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
+* Do `wget http://shoghicp.github.com/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
 * Then `chmod 0755 PocketMine-MP_Installer.sh`
 * After that do `./PocketMine-MP_Installer.sh`
 * That should download PocketMine, compile PHP5 and configure it to run.
@@ -62,8 +62,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 1
 * Download the Linux Automated Installer to the folder you want to install it.
- * [PocketMine-MP_Installer.sh](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh)
- * `wget http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
+ * [PocketMine-MP_Installer.sh](http://shoghicp.github.com/PocketMine-MP/d/PocketMine-MP_Installer.sh)
+ * `wget http://shoghicp.github.com/PocketMine-MP/d/PocketMine-MP_Installer.sh -O PocketMine-MP_Installer.sh`
 * Open the Terminal and go to that folder.
 
 ### Step 2
