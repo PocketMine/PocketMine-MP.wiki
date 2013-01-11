@@ -21,3 +21,4 @@ In this place you'll find information about __PocketMine-MP__, and more useful t
 
 # Other Pages
 * List of [Third-Party Tools](wiki/Third-Party-Tools-and-Documentation)
+* List of [Mailing Lists] (wiki/Mailing-Lists)
