@@ -1,17 +1,5 @@
 __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/milestones)__
 
-## Working On _for next release_
-* [ ] Explosions
-* [ ] Use a Thread for ticks
-* [ ] Make entire server Threaded
-* [x] UPnP Port Forwarding
-* [x] Error dumps on server crash
-* [x] Console parameters
-* [x] New compile script for Linux
-* [x] Entity despawning memory leak
-* [ ] New API events
-
-
 ## Not Fixing
 - Random strips and chunks of different land not sticking (the ones shown before world chunks are loaded)
 
@@ -40,7 +28,7 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 * Portals
 * TNT Igniting and explosions
 
-## Beta (Survival)
+## [Beta (Survival)](https://github.com/shoghicp/PocketMine-MP/issues/54)
 
 - Mob spawning
 - Mob behavior
