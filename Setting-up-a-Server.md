@@ -1,7 +1,9 @@
-* ### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
 ***
 
 __This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
+#### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
+
+
 
 ## Requirements __(skip these if you're using the Automatic Installer)__
 * [PHP](http://php.net/downloads.php) >= 5.3.3
