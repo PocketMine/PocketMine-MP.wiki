@@ -1,5 +1,4 @@
-
-### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
+* ### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
 ***
 
 __This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
