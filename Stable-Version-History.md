@@ -1,3 +1,22 @@
+## [Alpha_1.0.6](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.6)
+* Correct blocks with metadata drop
+* Placing blocks where an Entity is #39
+* Doble Doors #53
+* Chat API #51
+* Optional online players broadcast #48
+* Event repetition loop #24
+* More API events #37
+* Player Disconnect memory leak #45 #55
+* Unfreed handlers and events responses memory leak
+* Unfreed actions memory leak
+* Linux Compile script without root
+* Correct entity despawning
+* Fall Damage fix
+* UPnP Port Forwarding
+* Console parameters
+* Error dump on server crash
+* Added Iron Doors
+
 ## [Alpha_1.0.5](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.5)
 * Added version numeration & parsing
 * Fixed item spawning
