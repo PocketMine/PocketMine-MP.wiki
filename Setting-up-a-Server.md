@@ -1,3 +1,5 @@
+
+### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
 ***
 
 __This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
@@ -77,6 +79,3 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
-
-
-## [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
