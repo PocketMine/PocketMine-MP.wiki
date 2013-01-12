@@ -58,7 +58,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ### Step 0 - Dependencies
 * You'll have to install `gcc`, `make`, `automake`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
 
-* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install build-essentials automake autoconf make gcc-multilib gcc`
+* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc`
 
 ### Step 1
 * Download the Linux Automated Installer to the folder you want to install it.
@@ -77,3 +77,6 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
+
+
+## [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
