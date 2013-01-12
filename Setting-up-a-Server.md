@@ -38,7 +38,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 2
 * Open the __Terminal__
-* Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf` `m4`
+* Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf` `m4` `libtool`
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
@@ -59,9 +59,9 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Linux
 
 ### Step 0 - Dependencies
-* You'll have to install `gcc`, `make`, `automake`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
+* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
 
-* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc`
+* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
 * Download the Linux Automated Installer to the folder you want to install it.
