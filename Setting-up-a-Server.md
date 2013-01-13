@@ -104,3 +104,4 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 4
 * Run the server to ensure it works correctly
+* It's also recommended to re-download or re-compile the PHP Installer that comes with PocketMine. It's updated sometimes
