@@ -80,3 +80,23 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
 * Edit the server.properties to suit your needs
+
+
+
+## How to Update the Server
+* New versions of the server get released, and you'll have to update
+### Step 0 _(optional)_
+* Make a backup of your files
+
+### Step 1
+* Delete the folder "__src__".
+* This will ensure you get all the files correctly
+
+### Step 2
+* [Download the new version](http://shoghicp.github.com/PocketMine-MP/)
+
+### Step 3
+* Extract the downloaded file and __overwrite__ all the files (no settings or data will be modified)
+
+### Step 4
+* Run the server to ensure it works correctly
