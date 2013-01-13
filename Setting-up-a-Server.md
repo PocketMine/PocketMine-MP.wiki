@@ -2,7 +2,7 @@
 
 __This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
 #### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
-
+#### [How to Update the Server](#update)
 
 
 ## Requirements __(skip these if you're using the Automatic Installer)__
@@ -85,13 +85,13 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ***
 
 
-# How to Update the Server
+# <a id=update></a> How to Update the Server
 * New versions of the server get released, and you'll have to update
 ### Step 0 _(optional)_
 * Make a backup of your files
 
 ### Step 1
-* Delete the folder "__src__".
+* Delete the folder __"src"__.
 * This will ensure you get all the files correctly
 
 ### Step 2
