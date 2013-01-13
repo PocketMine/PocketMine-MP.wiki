@@ -82,8 +82,10 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Edit the server.properties to suit your needs
 
 
+***
 
-## How to Update the Server
+
+# How to Update the Server
 * New versions of the server get released, and you'll have to update
 ### Step 0 _(optional)_
 * Make a backup of your files
