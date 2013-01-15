@@ -14,7 +14,7 @@ description=Server made using PocketMine-MP
 motd=Welcome @username to this server!
 invisible=false
 port=19132
-memory-limit=512M
+memory-limit=256M
 last-update=false
 update-channel=stable
 white-list=false
@@ -58,9 +58,9 @@ server-id=false
 * Port that the server will listen on. Note that the Client will only show servers on the range 19132-19135
 
 ### memory-limit
-* Default _512M_
+* Default _256M_
 * Type __integer__ (plus unit suffix)
-* Maximum memory that the server will allocate
+* Maximum memory that the server will allocate. __The server doesn't work correctly with less than 128M__
 
 ### last-update
 * Type __integer__
