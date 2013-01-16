@@ -2,6 +2,7 @@
 * [Tutorial of Setting up the server](./Setting-up-a-Server)
 
 ## How do I connect to the server?
+* You'll have to use the complete Minecraft PE version. __(Not the Demo)__
 * If the server is running on a machine in the same network, you can join it directly.
 * If it's on another network (like online), you must set up a proxy or modify your Minecraft PE. Check [Third-Party Tools](Third-Party-Tools-and-Documentation)
 
