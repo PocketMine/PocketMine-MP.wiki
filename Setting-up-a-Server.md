@@ -18,8 +18,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
 ### Step 1
 * Download the __PocketMine-MP Installer__ (click links below to download)
- * [Self-extracting EXE](http://www.mediafire.com/?7pmmggs57nd8zox) _[[mirror](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.exe)]_ 22.7MB
-* Extract where do you want, and run __"install.cmd"__ doble-clicking it.
+ * [Self-extracting EXE](http://www.mediafire.com/?roobbbq009cq565) _[[mirror](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.exe)]_ ~8.6MB
 * It will install PHP dependencies and download the latest server source from Github
 
 ### Step 2
