@@ -24,3 +24,14 @@
  * __unsigned integer__ _length_: Length of the data (check _compressed_ field)
  * __data__: Custom fields using the _string_ + _byte array_ (using ushorts for length) format
 * __byte array__ _payload_: The real world data, with a Location Header and then block data
+
+##### Location Table
+* It is compused of sequential Chunk Columns information. The number of sections it's `(width / 16) ^ 2`
+
+* __unsigned byte__ _X_: Chunk X (real X floored to the nearest 16 multiple)
+* __unsigned byte__ _Z_: Chunk Z
+* __unsigned integer__ _offset_: Chunk data start offset
+* __16 bit field__ _bitmap_: Specifies which sections are not empty in this chunk
+
+
+##### World Payload
