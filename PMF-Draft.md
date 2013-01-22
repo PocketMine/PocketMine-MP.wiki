@@ -24,11 +24,10 @@
 * __float__ _spawnZ_: Spawn point Z coord
 * __unsigned short__ _width_: `256` Must be divisible by 16
 * __unsigned byte__ _height_: `128` Must be divisible by 16
-* __byte__ _compressed_: If _true_ (1), the _extra_ and _payload_ fields will be compressed using zlib Deflate
-* __byte array__ _extra_: This field follows a custom structure
- * __unsigned integer__ _length_: Length of the data (check _compressed_ field)
+* __byte array__ _extra_: This field follows a custom structure, compressed using zlib Deflate
+ * __unsigned short__ _length_: Length of the data
  * __data__: Custom fields using the _string_ + _byte array_ (using ushorts for length) format
-* __byte array__ _payload_: The real world data, with a Location Header and then block data
+* __byte array__ _payload_: The real world data, with a Location Header and then block data. Compressed using zlib Deflate
 
 ##### Location Table
 * It is composed of sequential Chunk Columns information. The number of sections it's `(width / 16) ^ 2`
@@ -50,7 +49,7 @@
 * __string__ _author_
 * __string__ _class_: Main class to load the plugin
 * __string__ _identifier_: The Plugin Repository identifier (checking updates)
-* __string__ _data_: Optional data
-* __byte__ _flags_: Bit flags
- * `0x01` _compressed_
-* __byte array__ _code_: cleaned up code, and if _compressed_ = true,  compressed using zlib Deflate
+* __byte array__ _extra_: This field follows a custom structure, compressed using zlib Deflate
+ * __unsigned short__ _length_: Length of the data
+ * __data__: Custom fields using the _string_ + _byte array_ format
+* __byte array__ _code_: cleaned up code, compressed using zlib Deflate
