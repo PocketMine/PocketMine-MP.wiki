@@ -8,7 +8,6 @@
 ### Header
 * __byte__ _version_: `0x01` The parser version to use
 * __byte__ _type_: `0x00` Data type (`0x00` => World)
-* __integer__ _length_: The length of the data
 
 #### World Data `0x00`
 * This World Data format is based on the [Anvil format](http://www.minecraftwiki.net/wiki/Anvil_file_format), mixed with the [Pocket format](http://www.minecraftwiki.net/wiki/Pocket_Edition_level_format) to allow faster network chunk sending, less disk usage and compression. 
