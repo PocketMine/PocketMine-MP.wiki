@@ -6,12 +6,16 @@
 * If a binary type has a <sup>LE</sup> after it, it means that it's _[Little Endian](http://en.wikipedia.org/wiki/Endianness)_
 
 ### Header
+* `PMF` header
 * __byte__ _version_: `0x01` The parser version to use
-* __byte__ _type_: `0x00` Data type (`0x00` => World)
+* __byte__ _type_: `0x00` Data type
+ * `0x00` => World
+ * `0x01` => Plugin
 
 #### World Data `0x00`
 * This World Data format is based on the [Anvil format](http://www.minecraftwiki.net/wiki/Anvil_file_format), mixed with the [Pocket format](http://www.minecraftwiki.net/wiki/Pocket_Edition_level_format) to allow faster network chunk sending, less disk usage and compression. 
 
+* __byte__ _format version_: `0x00`
 * __string__ _name_: The name of the world
 * __integer__ _seed_: Seed used to generate the world
 * __integer__ _time_: Actual time in the world
@@ -36,3 +40,16 @@
 
 
 ##### World Payload
+
+
+
+#### Plugin `0x01`
+* __byte__ _format version_: `0x00`
+* __string__ _name_
+* __string__ _version_
+* __string__ _author_
+* __string__ _class_: Main class to load the plugin
+* __string__ _data_: Optional data
+* __byte__ _flags_: Bit flags
+ * `0x01` _compressed_
+* __byte array__ _code_: cleaned up code, and if _compressed_ = true,  compressed using zlib Deflate
