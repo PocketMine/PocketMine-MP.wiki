@@ -11,6 +11,8 @@
 * __integer__ _length_: The length of the data
 
 #### World Data `0x00`
+* This World Data format is based on the [Anvil format](http://www.minecraftwiki.net/wiki/Anvil_file_format), mixed with the [Pocket format](http://www.minecraftwiki.net/wiki/Pocket_Edition_level_format) to allow faster network chunk sending, less disk usage and compression. 
+
 * __string__ _name_: The name of the world
 * __integer__ _seed_: Seed used to generate the world
 * __integer__ _time_: Actual time in the world
@@ -26,7 +28,7 @@
 * __byte array__ _payload_: The real world data, with a Location Header and then block data
 
 ##### Location Table
-* It is compused of sequential Chunk Columns information. The number of sections it's `(width / 16) ^ 2`
+* It is composed of sequential Chunk Columns information. The number of sections it's `(width / 16) ^ 2`
 
 * __unsigned byte__ _X_: Chunk X (real X floored to the nearest 16 multiple)
 * __unsigned byte__ _Z_: Chunk Z
