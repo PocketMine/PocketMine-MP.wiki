@@ -49,6 +49,7 @@
 * __string__ _version_
 * __string__ _author_
 * __string__ _class_: Main class to load the plugin
+* __string__ _identifier_: The Plugin Repository identifier (checking updates)
 * __string__ _data_: Optional data
 * __byte__ _flags_: Bit flags
  * `0x01` _compressed_
