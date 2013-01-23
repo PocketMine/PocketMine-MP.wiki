@@ -1,3 +1,18 @@
+## [Alpha_1.0.7](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.7)
+* Multiple Config Formats class
+* ANSI Color Codes support
+* Ban API
+* Chat API #51
+* Chunk Corruption #66
+* Inventory partial check
+* Partial Inventory Saving (only picked blocks)
+* Correct time sending #64 #65
+* #62 Division by zero
+* Correct lateral slab placement
+* Fixed When placing a block in a slab, it becomes a double one (only stone)
+* Generated trees now look more normal
+* Player jerking fixed
+
 ## [Alpha_1.0.6](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.6)
 * Correct blocks with metadata drop
 * Placing blocks where an Entity is #39
