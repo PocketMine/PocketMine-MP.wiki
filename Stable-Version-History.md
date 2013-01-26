@@ -1,3 +1,10 @@
+## [Alpha_1.0.8](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.8)
+* Multiple memory leaks fixed
+* Lava, fire, cactus, drowing and suffocation damage
+* Fixed item restoration duplication bug
+* Kill messages
+* Bonemeal grows tall grass and flowers on grass
+
 ## [Alpha_1.0.7](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.7)
 * _Released due to changes in the pthreads extension_
 * __Use the latest installer with this release! [link](http://www.pocketmine.org/)__
