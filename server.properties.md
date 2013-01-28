@@ -6,30 +6,6 @@ If you are going to edit server.properties it is important that you use the same
 As of the Development release [19aa4bd5](https://github.com/shoghicp/PocketMine-MP/commit/19aa4bd5274445a6c90cea6e4644dacfa8f19d56), you can set those options through the command line.
 Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=on`
 
-## Default server.properties
-```
-#PocketMine-MP default server properties
-server-name=A Minecraft Server
-description=Server made using PocketMine-MP
-motd=Welcome @username to this server!
-invisible=false
-port=19132
-memory-limit=256M
-last-update=false
-update-channel=stable
-white-list=false
-debug=2
-max-players=20
-server-type=normal
-time-per-second=20
-gamemode=1
-difficulty=1
-generator=
-generator-settings=
-level-name=false
-server-id=false
-```
-
 ## Server Properties
 
 ### server-name
@@ -132,3 +108,8 @@ server-id=false
 * Default _false_
 * Type __boolean__
 * _Only on Windows._ Activates UPnP automatic port forwarding so external users can connect to your server.
+
+### send-usage
+* Default _true_
+* Type __boolean__
+* Sends anonymous usage data to PocketMine.org, including the release version, online users and OS (win, linux, mac)
