@@ -1,3 +1,18 @@
+## [Alpha_1.1](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.1)
+* [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/57)
+* __0.6.0 update__
+* Signs
+* Armor
+* Eating
+* Entity & Tile Entity saving
+* Entity Gravity
+* Entity Metadata
+* Item Despawn (5 minutes)
+* Void damage
+* Burning damage
+* New types of blocks
+* New placement rules for stairs & slabs
+
 ## [Alpha_1.0.8](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.0.8)
 * Multiple memory leaks fixed
 * Lava, fire, cactus, drowing and suffocation damage
