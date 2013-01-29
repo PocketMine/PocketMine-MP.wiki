@@ -17,8 +17,9 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
 ### Step 1
-* Download the __PocketMine-MP Installer__ (click links below to download)
- * [Self-extracting EXE](http://www.mediafire.com/?roobbbq009cq565) _[[mirror](http://shoghicp.github.com.nyud.net/PocketMine-MP/d/PocketMine-MP_Installer.exe)]_ ~8.6MB
+* Download the __PocketMine-MP Auto Installer__
+ * [Latest](http://www.pocketmine.org/)
+ * [Direct Link](http://www.pocketmine.org/get/windows/PocketMine-MP_Installer_0.6.exe)
 * It will install PHP dependencies and download the latest server source from Github
 
 ### Step 2
@@ -41,7 +42,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
-* Do `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.3.sh -O PocketMine-MP_Installer.sh`
+* Do `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh -O PocketMine-MP_Installer.sh`
 * Then `chmod 0755 PocketMine-MP_Installer.sh`
 * After that do `./PocketMine-MP_Installer.sh`
 * That should download PocketMine, compile PHP5 and configure it to run.
@@ -64,8 +65,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 ### Step 1
 * Download the Linux Automated Installer to the folder you want to install it.
- * [PocketMine-MP_Installer.sh](http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.3.sh)
- * `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.3.sh -O PocketMine-MP_Installer.sh`
+ * [PocketMine-MP_Installer.sh](http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh)
+ * `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh -O PocketMine-MP_Installer.sh`
 * Open the Terminal and go to that folder.
 
 ### Step 2
