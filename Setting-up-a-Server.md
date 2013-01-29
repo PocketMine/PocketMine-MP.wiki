@@ -6,8 +6,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 
 ## Requirements __(skip these if you're using the Automatic Installer)__
-* [PHP](http://php.net/downloads.php) >= 5.3.3
- * _PHP 5.4.x is recommended_
+* [PHP](http://php.net/downloads.php) >= 5.4.0
 * [Socket](http://php.net/manual/en/sockets.installation.php) extension enabled _(by default)_
 * [SQLite3](http://php.net/manual/en/sqlite3.installation.php) extension enabled _(by default)_
 * [cURL](http://php.net/manual/en/curl.installation.php) extension enabled
