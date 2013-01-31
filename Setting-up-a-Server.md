@@ -18,7 +18,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ### Step 1
 * Download the __PocketMine-MP Auto Installer__
  * [Latest](http://www.pocketmine.org/)
- * [Direct Link](http://www.pocketmine.org/get/windows/PocketMine-MP_Installer_0.6.exe)
+ * [Direct Link](http://www.pocketmine.org/get/windows/PocketMine-MP_Installer_0.7.exe)
 * It will install PHP dependencies and download the latest server source from Github
 
 ### Step 2
