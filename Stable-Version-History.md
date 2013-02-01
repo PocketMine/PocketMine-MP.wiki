@@ -1,3 +1,7 @@
+## [Alpha_1.2](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.2)
+* Nametags
+* Adventure Mode
+
 ## [Alpha_1.1](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.1)
 * [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/57)
 * __0.6.0 update__
