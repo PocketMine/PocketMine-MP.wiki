@@ -74,8 +74,8 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 
 ### gamemode
 * Default _1_
-* Type __integer__ (0-1)
-* Defines the mode of gameplay, Survival 0, Creative 1. Only creative is "usable", survival mode is in development
+* Type __integer__ (0-2)
+* Defines the mode of gameplay, Survival 0, Creative 1, Adventure 2. Survival  and Adventure mode is in development, Creative is completed
 
 ### difficulty
 * Default _1_
