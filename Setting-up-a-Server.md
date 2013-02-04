@@ -41,7 +41,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
-* Do `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh -O PocketMine-MP_Installer.sh`
+* Do `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh -O PocketMine-MP_Installer.sh`
 * Then `chmod 0755 PocketMine-MP_Installer.sh`
 * After that do `./PocketMine-MP_Installer.sh`
 * That should download PocketMine, compile PHP5 and configure it to run.
@@ -58,14 +58,14 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/linux-icon.png) Linux
 
 ### Step 0 - Dependencies
-* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`
+* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
 
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
 * Download the Linux Automated Installer to the folder you want to install it.
- * [PocketMine-MP_Installer.sh](http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh)
- * `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.5.sh -O PocketMine-MP_Installer.sh`
+ * [PocketMine-MP_Installer.sh](http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh)
+ * `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh -O PocketMine-MP_Installer.sh`
 * Open the Terminal and go to that folder.
 
 ### Step 2
@@ -86,6 +86,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 # <a id=update></a> How to Update the Server
 * New versions of the server get released, and you'll have to update.
+
+* If you are using the Auto Installer for Linux/Mac, you can use the flag `-u` so it does not recompile PHP again, updating only server files.
 
 
 ### Step 0 _(optional)_
