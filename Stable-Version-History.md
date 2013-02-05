@@ -1,3 +1,12 @@
+## [Alpha_1.2](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.2)
+* [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/78)
+* __This version has not been released__
+* Block API rewrite
+* Big improvements in chunk sending
+* Block and Items properties, and the ability to be spawned via its name
+* Fall Damage
+* Plant Growth
+
 ## [Alpha_1.1.1](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.1.1)
 * Nametags
 * Adventure Mode
