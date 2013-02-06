@@ -36,7 +36,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install [MacPorts](http://www.macports.org/)
 
 ### Step 2
-* Open the __Terminal__
+* Open the __[Terminal](http://www.ehow.com/how_8308841_open-macbook-terminal.html)__
 * Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf` `m4` `libtool`
 * Install a packet using `sudo port install PACKAGE`
 
