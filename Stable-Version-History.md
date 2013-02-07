@@ -2,6 +2,7 @@
 * [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/78)
 * __This version has not been released__
 * Block API rewrite
+* Permission system
 * Big improvements in chunk sending
 * Block and Items properties, and the ability to be spawned via its name
 * Fall Damage
