@@ -7,7 +7,6 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 - Some chunk columns doesn't get loaded
 - Players can often hear "echos" of their own block interactions' SFX (torch placed, block destroyed, etc. most noticeable when moving around as you place.)
 
-### [Alpha 1.1](https://github.com/shoghicp/PocketMine-MP/issues/57)
 ### [Alpha 1.2](https://github.com/shoghicp/PocketMine-MP/issues/78)
 ### [Alpha 1.3](https://github.com/shoghicp/PocketMine-MP/issues/98)
 
