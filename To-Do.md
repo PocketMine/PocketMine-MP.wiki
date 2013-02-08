@@ -9,10 +9,6 @@ __Check Milestones [here](https://github.com/shoghicp/PocketMine-MP/issues/miles
 
 ### [Alpha 1.1](https://github.com/shoghicp/PocketMine-MP/issues/57)
 ### [Alpha 1.2](https://github.com/shoghicp/PocketMine-MP/issues/78)
-
-### Alpha 1.3
-* Multiworld Support
-* Portals
-* TNT Igniting and explosions
+### [Alpha 1.3](https://github.com/shoghicp/PocketMine-MP/issues/98)
 
 ## [Beta (Survival)](https://github.com/shoghicp/PocketMine-MP/issues/54)
