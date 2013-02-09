@@ -87,7 +87,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 # <a id=update></a> How to Update the Server
 * New versions of the server get released, and you'll have to update.
 
-* If you are using the Auto Installer for Linux/Mac, you can use the flag `-u` so it does not recompile PHP again, updating only server files.
+* If you are using the Auto Installer for Linux/Mac, you can use the flag `-u` so it does not recompile PHP again, updating only server files. Like `./<INSTALLER_NAME>.sh -u`
 
 
 ### Step 0 _(optional)_
