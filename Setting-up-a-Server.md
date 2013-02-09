@@ -33,7 +33,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 ### Step 1
-* Install [MacPorts](http://www.macports.org/)
+* Install [MacPorts](http://www.macports.org/) by using the [PKG Installer](http://www.macports.org/install.php#pkg) for MacPorts(Recommended)
+* Use alternative methods to install MacPorts(Advanced)
 
 ### Step 2
 * Open the __[Terminal](http://www.ehow.com/how_8308841_open-macbook-terminal.html)__
