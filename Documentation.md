@@ -1,15 +1,6 @@
-## Alpha Edition <br>
-Link: https://github.com/shoghicp/PocketMine-MP/archive/documentation.zip
+## Introduction
+Documentations are frequently updated, maintained and revised by sekjun9878 - PocketMine Development Team.
+There is no 'Releases' of the server documentation. Because the server and the documentation is being frequently updated to suit new APIs, it is only reasonable to have only one branch of the documentation.
 
-Note: May not work with Windows Notepad. Try using Notepad++ or any browser to open files.
-
-## Beta Editions <br>
-Currently only limited Beta Editions are avaliable.<br>
-Articles currently in Beta Edition are:
-* PlayerAPI
-* ChatAPI
-
-Download Link will be avaliable at a later time. For now use the link above.
-
-## Revised Editions <br>
-Currently no Revised Editions are avaliable.<br>
+## Links
+The documentations are developed and stored for public viewing on our [documentation](https://github.com/shoghicp/PocketMine-MP/tree/documentation) branch.
