@@ -44,7 +44,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
-* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/windows/)
+* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
 * Then, chmod it to 0755
 * Run it on the console
 * That should download PocketMine, compile PHP 5 and configure it to run.
@@ -66,7 +66,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
-* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/windows/)
+* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
 * Then, chmod it to 0755
 * Run it on the console
 * The script will install everything into a folder, without affecting your current installation.
