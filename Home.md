@@ -2,8 +2,6 @@
 
 In this place you'll find information about __PocketMine-MP__, and more useful things.
 
-
-### [Latest Stable Version](tags)
 ### [Stable Version History](wiki/Stable-Version-History)
 ###[Plugin Repository](http://shoghicp.github.com/PocketMine-MP/plugins.html)
 ### [FAQ: Frequently Asked Questions](wiki/Frequently-Asked-Questions)
