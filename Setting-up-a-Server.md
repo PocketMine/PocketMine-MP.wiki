@@ -5,6 +5,9 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 #### [How to Update the Server](#update)
 
 
+**<span style="color:red;">Notify [@PocketMine](https://twitter.com/PocketMine) if any file is down.</span>**
+
+
 ## Requirements __(skip these if you're using the Automatic Installer)__
 * [PHP](http://php.net/downloads.php) >= 5.4.0
 * [Socket](http://php.net/manual/en/sockets.installation.php) extension enabled _(by default)_
