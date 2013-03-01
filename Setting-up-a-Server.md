@@ -5,7 +5,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 #### [How to Update the Server](#update)
 
 
-**<span style="color:red;">Notify [@PocketMine](https://twitter.com/PocketMine) if any file is down.</span>**
+*Notify [@PocketMine](https://twitter.com/PocketMine) if any file is down.*
 
 
 ## Requirements __(skip these if you're using the Automatic Installer)__
