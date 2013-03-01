@@ -20,9 +20,8 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
 ### Step 1
 * Download the __PocketMine-MP Auto Installer__
- * [Latest](http://www.pocketmine.org/)
- * [Direct Link](http://www.pocketmine.org/get/windows/PocketMine-MP_Installer_0.7.exe)
-* It will install PHP dependencies and download the latest server source from Github
+ * [Download Link](https://sourceforge.net/projects/pocketmine/files/windows/)
+* It will install PHP dependencies and the latest Stable release
 
 ### Step 2
 * Run __"start.cmd"__, or start _"PocketMine-MP.php"_
@@ -45,10 +44,10 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * Install a packet using `sudo port install PACKAGE`
 
 ### Step 3
-* Do `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh -O PocketMine-MP_Installer.sh`
-* Then `chmod 0755 PocketMine-MP_Installer.sh`
-* After that do `./PocketMine-MP_Installer.sh`
-* That should download PocketMine, compile PHP5 and configure it to run.
+* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/windows/)
+* Then, chmod it to 0755
+* Run it on the console
+* That should download PocketMine, compile PHP 5 and configure it to run.
 
 ### Step 4
 * Type `./start.sh`
@@ -67,18 +66,13 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
-* Download the Linux Automated Installer to the folder you want to install it.
- * [PocketMine-MP_Installer.sh](http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh)
- * `wget http://www.pocketmine.org/get/linux/PocketMine-MP_Installer_0.6.sh -O PocketMine-MP_Installer.sh`
-* Open the Terminal and go to that folder.
-
-### Step 2
-* chmod 0755 the installer script (`chmod 0755 PocketMine-MP_Installer.sh`)
-* Run it `./PocketMine-MP_Installer.sh`
+* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/windows/)
+* Then, chmod it to 0755
+* Run it on the console
 * The script will install everything into a folder, without affecting your current installation.
 * Wait until the script downloads, compiles and installs everything.
 
-### Step 3
+### Step 2
 * Run `./start.sh`
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
