@@ -7,8 +7,8 @@
 
 ### Header
 * `PMF` header
-* __byte__ _version_: `0x01` The parser version to use
-* __byte__ _type_: `0x00` Data type
+* __byte__ _version_: The parser version to use, currently `0x01`
+* __byte__ _type_: Data type
  * `0x00` => World
  * `0x01` => Plugin
 
@@ -42,8 +42,8 @@
 
 
 
-#### Plugin `0x01`
-* __byte__ _format version_: `0x00`
+#### Plugin Data `0x01`
+* __byte__ _format version_: Currently `0x00`
 * __string__ _name_
 * __string__ _version_
 * __string__ _author_
