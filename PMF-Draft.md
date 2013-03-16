@@ -47,7 +47,7 @@
 * __string__ _name_
 * __string__ _version_
 * __string__ _author_
-* __short__ _API version__
+* __short__ _API version_
 * __string__ _class_: Main class to load the plugin
 * __string__ _identifier_: The Plugin Repository identifier (checking updates)
 * __byte array__ _extra_: This field follows a custom structure, compressed using zlib Deflate
