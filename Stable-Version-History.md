@@ -1,3 +1,14 @@
+## [Alpha_1.2.1](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.2)
+* [PMF Format](https://github.com/shoghicp/PocketMine-MP/wiki/PMF-Draft)
+* Dynamic Map Loading
+* Separated gamemode by Player (only usable by plugins)
+* Send buffer
+* Better NACK handling
+* Chests & Drop inventory changes
+* Quartz Blocks not getting placed
+* Usernames are now checked properly, case-insensitive (update your whitelist)
+* /sudo command
+
 ## [Alpha_1.2](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.2)
 * [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/78)
 * Block API rewrite
