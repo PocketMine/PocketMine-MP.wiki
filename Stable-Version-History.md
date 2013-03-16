@@ -8,6 +8,7 @@
 * Quartz Blocks not getting placed
 * Usernames are now checked properly, case-insensitive (update your whitelist)
 * /sudo command
+* Dynamic Window Title
 
 ## [Alpha_1.2](https://github.com/shoghicp/PocketMine-MP/tree/Alpha_1.2)
 * [Check the entire list](https://github.com/shoghicp/PocketMine-MP/issues/78)
