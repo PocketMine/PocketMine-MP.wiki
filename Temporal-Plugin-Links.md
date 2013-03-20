@@ -2,5 +2,12 @@ While we're working on the plugin repository, here you have some great plugins.
 
 
 * **[WorldEditor](https://github.com/shoghicp/WorldEditor)**: A port of World Edit for PocketMine
-* **[Omattyao's plugins](http://www.minecraftforum.net/topic/1678429-pocketmine-mp-plugins-by-omattyao-renewal-signconsole/)**: A compilation of plugins like SignConsole, PermissionPlus and ResidentManager (that manages login). You should check this.
+* **[Omattyao's plugins](http://www.minecraftforum.net/topic/1678429-pocketmine-mp-plugins-by-omattyao-renewal-signconsole/)**
+ * **SignConsole**: Run commands with a sign
+ * **PrivateAreaProtector**: Protects your private area from other players, so they can't place or break a block in that area.
+ * **PermissionPlus**: This is a command permissions plugin.
+ * **ResidentManager**: Manages player login, registering
+ * **TeleportPlus**: Create different teleport points
+ * *+ HealCommands, IDSearch, Prison, Chat Commands, EveryoneOP, GhostSignCleaner*
+* **[PocketMoney](http://www.minecraftforum.net/topic/1735205-pocketmine-mp-plugin-pocketmoney-economy-plugin/)**: PocketMoney is the PocketMine-MP plugin which provides your world with the economic system.
 * **[DevTools](https://github.com/shoghicp/DevTools)**: Development Tools for PocketMine. Package Plugins into the PMF format, create standalone versions of PocketMine 
