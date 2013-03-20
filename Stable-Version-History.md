@@ -1,4 +1,15 @@
-## [Alpha_1.2.1](../tree/Alpha_1.2)
+## [Alpha_1.2.2](../tree/Alpha_1.2.2)
+* *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
+* Lots of Plugin API additions (check the comparison)
+* Fixed respawning on top of chunks
+* Commands are easier to use now (you can omit arguments, paginated /help, removed /harm)
+* Sign Post orientation
+* Furnace Inventory
+* Signs are deleted now when destroyed
+* Fixed health handling
+* Independient player gamemode, change it via /gamemode
+
+## [Alpha_1.2.1](../tree/Alpha_1.2.1)
 * *[Compare](../compare/Alpha_1.2...Alpha_1.2.1)*
 * [PMF Format](../wiki/PMF-Draft)
 * Dynamic Map Loading
