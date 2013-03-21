@@ -10,4 +10,5 @@ While we're working on the plugin repository, here you have some great plugins.
  * **TeleportPlus**: Create different teleport points
  * *+ HealCommands, IDSearch, Prison, Chat Commands, EveryoneOP, GhostSignCleaner*
 * **[PocketMoney](http://www.minecraftforum.net/topic/1735205-pocketmine-mp-plugin-pocketmoney-economy-plugin/)**: PocketMoney is the PocketMine-MP plugin which provides your world with the economic system.
+* **[DemonKingz Plugins](http://www.minecraftforum.net/topic/1617577-pocketmine-mp-pluginslatest-antigriefcreative/)
 * **[DevTools](https://github.com/shoghicp/DevTools)**: Development Tools for PocketMine. Package Plugins into the PMF format, create standalone versions of PocketMine 
