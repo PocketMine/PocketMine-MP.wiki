@@ -32,9 +32,8 @@
 ##### Location Table
 * It is composed of sequential Chunk Columns information. The number of sections it's `width ^ 2`
 
-* __unsigned byte__ _X_: Chunk X (real X floored to the nearest 16 multiple)
-* __unsigned byte__ _Z_: Chunk Z
 * __unsigned integer__ _offset_: Chunk data start offset
+* __unsigned integer__ _length_: Data length
 * __16 bit field__ _bitmap_: Specifies which sections are not empty in this chunk
 
 
