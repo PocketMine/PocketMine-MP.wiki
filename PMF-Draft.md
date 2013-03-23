@@ -22,8 +22,8 @@
 * __float__ _spawnX_: Spawn point X coord
 * __float__ _spawnY_: Spawn point Y coord
 * __float__ _spawnZ_: Spawn point Z coord
-* __unsigned short__ _width_: `256` Must be divisible by 16
-* __unsigned byte__ _height_: `128` Must be divisible by 16
+* __unsigned byte__ _width_: Chunk width
+* __unsigned byte__ _height_: Chunk height
 * __byte array__ _extra_: This field follows a custom structure, compressed using zlib Deflate
  * __unsigned short__ _length_: Length of the data
  * __data__: Custom fields using the _string_ + _byte array_ (using ushorts for length) format
