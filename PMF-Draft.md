@@ -30,7 +30,7 @@
 * __byte array__ _payload_: The real world data, with a Location Header and then block data. Compressed using zlib Deflate
 
 ##### Location Table
-* It is composed of sequential Chunk Columns information. The number of sections it's `(width / 16) ^ 2`
+* It is composed of sequential Chunk Columns information. The number of sections it's `width ^ 2`
 
 * __unsigned byte__ _X_: Chunk X (real X floored to the nearest 16 multiple)
 * __unsigned byte__ _Z_: Chunk Z
