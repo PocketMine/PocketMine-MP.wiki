@@ -27,7 +27,7 @@
 * __byte array__ _extra_: This field follows a custom structure, compressed using zlib Deflate
  * __unsigned short__ _length_: Length of the data
  * __data__: Custom fields using the _string_ + _byte array_ (using ushorts for length) format
-* __byte array__ _payload_: The real world data, with a Location Header and then block data. Compressed using zlib Deflate
+* __byte array__ _payload_: The real world data, with a Location Header. Compressed using zlib Deflate
 
 ##### Location Table
 * It is composed of sequential Chunk Columns information. The number of sections it's `width ^ 2`
