@@ -3,7 +3,7 @@
 In this place you'll find information about __PocketMine-MP__, and more useful things.
 
 ### [Stable Version History](wiki/Stable-Version-History)
-### Plugin Repository(Currently Unavailable) [Temporal Plugin Links](wiki/Temporal-Plugin-Links)
+### Plugin Repository(http://plugins.pocketmine.net/)
 ### [FAQ: Frequently Asked Questions](wiki/Frequently-Asked-Questions)
 
 # Documentation
