@@ -42,11 +42,6 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __integer__
 * Used by the ServerAPI to check for updates
 
-### update-channel
-* Default `stable`
-* Type __string__
-* Type of the release you want to get notified. (stable, dev)
-
 ### white-list
 * Default _false_
 * Type __boolean__
@@ -67,20 +62,15 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __string__
 * Defines server type shown in server list. (normal, minecon)
 
-### time-per-second
-* Default _20_
-* Type __integer__
-* Time ticks per second, higher values will cause shorter day/night cycles
-
 ### gamemode
 * Default _1_
 * Type __integer__ (0-2)
-* Defines the mode of gameplay, Survival 0, Creative 1, Adventure 2. Survival  and Adventure mode is in development, Creative is completed
+* Defines the mode of gameplay, Survival 0, Creative 1, Adventure 2.
 
 ### difficulty
 * Default _1_
 * Type __integer__ (0-3)
-* Level of difficulty of the game, not working at the moment (Survival mode only)
+* Level of difficulty of the game, not working at the moment (Survival/Adventure mode only)
 
 ### generator
 * Default _blank_
@@ -112,4 +102,5 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 ### send-usage
 * Default _true_
 * Type __boolean__
-* Sends anonymous usage data to PocketMine.org, including the release version, online users and OS (win, linux, mac)
+* Sends anonymous usage data to PocketMine.net, including the release version, online users and OS (win, linux, mac)
+* These are shown [here](http://stats.pocketmine.net/)
