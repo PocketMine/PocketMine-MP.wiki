@@ -1,4 +1,3 @@
-https://github.com/shoghicp/PocketMine-MP/compare/Alpha_1.2.2...master
 ## Alpha_1.2.3
 * Not Released!
 * *[Compare](../compare/Alpha_1.2.2...master)*
