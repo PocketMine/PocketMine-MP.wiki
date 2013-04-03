@@ -1,3 +1,14 @@
+https://github.com/shoghicp/PocketMine-MP/compare/Alpha_1.2.2...master
+## Alpha_1.2.3
+* Not Released!
+* *[Compare](../compare/Alpha_1.2.2...master)*
+* ACK/NACK packet recovery system
+* Ping/Pong system
+* Items attack damage
+* PMF Levels
+* Better map Importing
+* Fixed Chests, crashes and more bugs
+
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
 * *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
 * Lots of Plugin API additions (check the comparison)
