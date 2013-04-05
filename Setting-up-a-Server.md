@@ -35,7 +35,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 ## ![](http://shoghicp.github.com/PocketMine-MP/apple-icon.png) Mac
 
 A better tutorial for Mac has been made by _Sam Damon_, and its available in his blog:
-* [Setting up a PocketMine-MP Server on Mac](https://github.com/shoghicp/PocketMine-MP/wiki/Setting-up-a-Server)
+* [Setting up a PocketMine-MP Server on Mac](http://samdamonsblog.wordpress.com/minecraft/pocketmine-mp/)
 
 ### Step 1
 * Install [MacPorts](http://www.macports.org/) by using the [PKG Installer](http://www.macports.org/install.php#pkg) for MacPorts(Recommended)
