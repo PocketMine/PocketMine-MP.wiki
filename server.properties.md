@@ -68,6 +68,11 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __integer__ (0-2)
 * Defines the mode of gameplay, Survival 0, Creative 1, Adventure 2.
 
+### allow-flight
+* Default _true_
+* Type __bool__
+* Allows users to use flight on your server while in Survival mode, if they have a mod that provides flight installed.
+
 ### pvp
 * Default _true_
 * Type __bool__
