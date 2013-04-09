@@ -28,10 +28,11 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __boolean__
 * If _true_, the server won't be shown in Server List (but will send reply packets)
 
-### port
+### server-port
 * Default _19132_
 * Type __integer__
 * Port that the server will listen on. Note that the Client will only show servers on the range 19132-19135
+ * This port must be [forwarded](http://en.wikipedia.org/wiki/Port_forwarding) if the server is hosted in a network using [NAT](http://en.wikipedia.org/wiki/Network_address_translation) (If you have a home router/firewall).
 
 ### memory-limit
 * Default _256M_
@@ -76,6 +77,11 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Default _1_
 * Type __integer__ (0-3)
 * Level of difficulty of the game, not working at the moment (Survival/Adventure mode only)
+
+### view-distance
+* Default _7_
+* Type __integer__
+* Sets the amount of world data the server sends the client, measured in chunks in each direction of the player.
 
 ### spawn-protection
 * Default _16_
