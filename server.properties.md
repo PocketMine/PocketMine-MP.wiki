@@ -23,7 +23,7 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __string__
 * Text that is sent to welcome a player
 
-### invisible
+### server-invisible
 * Default _false_
 * Type __boolean__
 * If _true_, the server won't be shown in Server List (but will send reply packets)
