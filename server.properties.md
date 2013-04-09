@@ -48,7 +48,7 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Enables or disables whitelisting
 
 ### debug
-* Default _2_
+* Default _1_
 * Type __integer__ (0-3)
 * Level of verbosity of server console (0 => Errors, 1 => Normal, 2 => Debug, 3 => Internal)
 
@@ -76,6 +76,12 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Default _1_
 * Type __integer__ (0-3)
 * Level of difficulty of the game, not working at the moment (Survival/Adventure mode only)
+
+### spawn-protection
+* Default _16_
+* Type __integer__
+* Determines the radius of the spawn protection.
+ * _Note: Setting this to 0 will not disable spawn protection. 0 will protect the single block at the spawn point._
 
 ### generator
 * Default _blank_
