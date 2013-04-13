@@ -98,7 +98,7 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 * This will ensure you get all the files correctly
 
 ### Step 2
-* [Download the new version](http://www.pocketmine.org/)
+* [Download the new version](http://www.pocketmine.net/)
 
 ### Step 3
 * Extract the downloaded file and __overwrite__ all the files (no settings or data will be modified)
