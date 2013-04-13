@@ -1,4 +1,4 @@
-## Alpha_1.2.3
+## Alpha_1.2.3 / Alpha_1.3
 * Not Released!
 * *[Compare](../compare/Alpha_1.2.2...master)*
 * ACK/NACK packet recovery system
@@ -7,6 +7,10 @@
 * PMF Levels
 * Better map Importing
 * Fixed Chests, crashes and more bugs
+* Hack protection
+* Added new commands
+* Lots of small changes
+* In-game spawn protection
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
 * *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
