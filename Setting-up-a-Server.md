@@ -14,7 +14,6 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 * [SQLite3](http://php.net/manual/en/sqlite3.installation.php) extension enabled _(by default)_
 * [cURL](http://php.net/manual/en/curl.installation.php) extension enabled
 * [pthreads](https://github.com/krakjoe/pthreads) extension enabled
-* [GMP](http://php.net/manual/en/gmp.installation.php) extension enabled
 * [Zlib](http://php.net/manual/en/zlib.installation.php) extension enabled
 
 ## ![](http://shoghicp.github.com/PocketMine-MP/windows-icon.png) Windows
