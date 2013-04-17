@@ -13,6 +13,7 @@
 * Buckets, Cakes
 * Blocks as torches drops when broken its support block
 * In-game spawn protection
+* Ability to modify the Creative player's inventory via plugins
 * Optional Item enforcement (without crafting)
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
