@@ -10,7 +10,10 @@
 * Hack protection
 * Added new commands
 * Lots of small changes
+* Buckets, Cakes
+* Blocks as torches drops when broken its support block
 * In-game spawn protection
+* Optional Item enforcement (without crafting)
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
 * *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
