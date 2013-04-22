@@ -1,7 +1,9 @@
-## Alpha_1.2.3 / Alpha_1.3
+## Alpha_1.3
 * Not Released!
+* [Check the entire list](../issues/98)
 * *[Compare](../compare/Alpha_1.2.2...master)*
 * RCON protocol
+* Query protocol
 * ACK/NACK packet recovery system
 * Ping/Pong system
 * Items attack damage
