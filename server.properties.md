@@ -126,3 +126,29 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __boolean__
 * Sends anonymous usage data to PocketMine.net, including the release version, online users and OS (win, linux, mac)
 * These are shown [here](http://stats.pocketmine.net/)
+
+### RCON
+RCON is a protocol to allow remote access to the server console.
+
+#### enable-rcon
+* Default _false_
+* Type __boolean__
+* Enables RCON in the server
+
+#### rcon.port
+* Default _19132_
+* Type __integer__
+* TCP port to listen for incoming connections
+
+#### rcon.password
+* Default _RANDOM_
+* Type __string__
+* The password that RCON will check. And empty string will cause all the requests to be refused.
+
+### Query
+Enables the GameSpy4 UT3 Query Protocol server listener. Used to get information about server.
+
+#### enable-query
+* Default _false_
+* Type __boolean__
+* Enables Query in the server
