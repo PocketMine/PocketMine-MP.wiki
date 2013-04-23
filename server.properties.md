@@ -48,11 +48,6 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Type __boolean__
 * Enables or disables whitelisting
 
-### debug
-* Default _1_
-* Type __integer__ (0-3)
-* Level of verbosity of server console (0 => Errors, 1 => Normal, 2 => Debug, 3 => Internal)
-
 ### max-players
 * Default _20_
 * Type __integer__
@@ -128,7 +123,8 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * These are shown [here](http://stats.pocketmine.net/)
 
 ### RCON
-RCON is a protocol to allow remote access to the server console. It'll listen on the same port as the server, but using TCP.
+RCON is a protocol to allow remote access to the server console. It'll listen y default on the same port as the server, but using TCP.
+You can also set the `rcon.port`, `rcon.threads` and `rcon.clients-per-thread` properties, but you'll have to manually.
 
 #### enable-rcon
 * Default _false_
@@ -139,6 +135,7 @@ RCON is a protocol to allow remote access to the server console. It'll listen on
 * Default _RANDOM_
 * Type __string__
 * The password that RCON will check. And empty string will cause all the requests to be refused.
+
 
 ### Query
 Enables the GameSpy4 UT3 Query Protocol server listener. Used to get information about server. It'll listen on the same port as the server (using the same UDP interface).
