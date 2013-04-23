@@ -124,7 +124,7 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 
 ### RCON
 RCON is a protocol to allow remote access to the server console. It'll listen y default on the same port as the server, but using TCP.
-You can also set the `rcon.port`, `rcon.threads` and `rcon.clients-per-thread` properties, but you'll have to manually.
+You can also set the `rcon.port`, `rcon.threads` and `rcon.clients-per-thread` properties, but you'll have to manually add them.
 
 #### enable-rcon
 * Default _false_
