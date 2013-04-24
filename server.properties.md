@@ -89,6 +89,11 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 * Determines the radius of the spawn protection.
  * _Note: Setting this to 0 will not disable spawn protection. 0 will protect the single block at the spawn point._
 
+### item-enforcement
+* Default _false_
+* Type __boolean__
+* Forces item checking and inventory sending. Players are unable to hack items into, but won't be able to craft anything. This is enabled always for CREATIVE mode, the option is only applied to SURVIVAL/ADVENTURE mode.
+
 ### generator
 * Default _blank_
 * Type __string__
