@@ -1,7 +1,7 @@
 ## Introduction
 First of all, I would like to thank you for reading this tutorial.
 
-My online username is sekjun9878. I develop and author for the PocketMine-MP project and administrate servers for UltraSonic Gaming Network. I also am a high school student with a great ambition. My programming knowledge is not perfect. Its average for a 16 year old. But I know enough to teach people how to begin programming. If you are looking for a guy that knows everything and want to learn from the best, I suggest you  pay a decent amount of money and learn from a professional. But if you just want to start out, this guide is going to be perfect for you!
+My online username is sekjun9878. I develop and author for the PocketMine-MP project. I also am a high school student with a great ambition. My programming knowledge is not perfect. Its average for a 16 year old. But I know enough to teach people how to begin programming. If you are looking for a guy that knows everything and want to learn from the best, I suggest you  pay a decent amount of money and learn from a professional. But if you just want to start out, this guide is going to be perfect for you!
 
 In this tutorial, I am going to teach you everything you need to know to plan, program and publish a PocketMine-MP Plugin.
 
