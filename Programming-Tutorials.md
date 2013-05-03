@@ -40,9 +40,9 @@ I know that breaking the "What is programming?" barrier is hard. I have experien
 This chapter is going to be about planning your new plugin. Before you can start coding plugins, you need to have a solid plan to follow. Personally, many of my projects failed because I failed to make a plan before I started programming.
 
 The advantages of making a plan before programming are:
-More efficient time management
-Your project will not get stuck and trashed in mid-development.  This happens a lot more than you think and having a project that is half complete is just a complete waste of time.
-The structure and functions of your plugin will not change during and after development which could help in: Less bugs, cleaner and more understandable code, and modular programming.
+* More efficient time management
+* Your project will not get stuck and trashed in mid-development.  This happens a lot more than you think and having a project that is half complete is just a complete waste of time.
+* The structure and functions of your plugin will not change during and after development which could help in: Less bugs, cleaner and more understandable code, and modular programming.
 Like any other plan, writing, or article, your plan should always start with the name of your plugin. Write down a good name because you will be using this name when you set up your workspace.
 
 Your next step should be to write the purpose of the plugin. For example, a world edit plugin has a purpose of “Changing the terrain of the world to allow players to build easily”. The purpose should always contain how the plugin will be beneficial to servers and/or players. If you can’t think of any benefits of using your plugin, go back to the thinking stage.
