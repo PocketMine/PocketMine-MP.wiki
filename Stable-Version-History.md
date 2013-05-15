@@ -2,6 +2,8 @@
 * Not Released!
 * [Check the entire list](../issues/98)
 * *[Compare](../compare/Alpha_1.2.2...master)*
+* Selectors
+* Multiworld system
 * RCON protocol
 * Query protocol
 * ACK/NACK packet recovery system
