@@ -22,6 +22,8 @@
 * Armor damage reduction
 * Optional Item enforcement (without crafting)
 * Cached block changes
+* Autodetection of internal ticker
+* Command history support in Linux
 * Big packet sending
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
