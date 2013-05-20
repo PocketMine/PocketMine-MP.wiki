@@ -1,4 +1,4 @@
-![](http://shoghicp.github.com/PocketMine-MP/logo.png)
+![](http://www.pocketmine.net/favicon.png)
 
 In this place you'll find information about __PocketMine-MP__, and more useful things.
 
