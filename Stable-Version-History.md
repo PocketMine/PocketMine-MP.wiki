@@ -21,6 +21,8 @@
 * Ability to modify the Creative player's inventory via plugins
 * Armor damage reduction
 * Optional Item enforcement (without crafting)
+* Cached block changes
+* Big packet sending
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
 * *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
