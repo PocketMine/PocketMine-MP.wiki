@@ -4,9 +4,7 @@ _These plugins are loaded after the server starts._
 
 [How to install plugins (video)](http://www.youtube.com/watch?v=Jl0RFGBY2D0)
 
-###[Plugin Repository](http://shoghicp.github.com/PocketMine-MP/plugins.html)
-
-[Plugin Examples](Plugin-Examples)
+###[Plugin Repository](http://plugins.pocketmine.net/)
 
 # A plugin Structure
 ```
@@ -18,6 +16,7 @@ name=ExamplePlugin
 version=0.0.1
 author=shoghicp
 class=ExamplePlugin
+apiversion=7
 */
 
 class ExamplePlugin implements Plugin{
@@ -53,6 +52,7 @@ name=ExamplePlugin
 version=0.0.1
 author=shoghicp
 class=ExamplePlugin
+apiversion=7
 */
 ```
 The header is required. Here you'll define plugin information and loading procedure.
@@ -64,6 +64,9 @@ The header is required. Here you'll define plugin information and loading proced
 * _Required_
 * Version number
 
+### description
+* Describes your plugin, only for informative purposes
+
 ### author
 * _Required_
 * The author of the plugin
@@ -72,9 +75,9 @@ The header is required. Here you'll define plugin information and loading proced
 * _Required_
 * Class Name that is used to init the Plugin
 
-### api
-* _Optional_, default _true_
-* If false, the Plugin API will pass you as the second parameter to the constructor the Server object. This is discouraged, and will be warned at load time.
+### apiversion
+* _Required_
+* The versions that the plugin has been designed to work for. Example: `7` `5,6,7`
 
 
 ## Main Class
