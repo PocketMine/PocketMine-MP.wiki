@@ -102,9 +102,7 @@ Example: `php PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=
 ### generator-settings
 * Default _blank_
 * Type __string__
-* The settings used to customize world generation.
-* Example: `7;24;20x0;2x20;2x1;3x3;2;spawn-surface(24);spawn-radius(10);torches(1)`
- * Bedrock, Sandstone, 20 X Air, 2 X Glass, 2 X Stone, 3 X Dirt, Grass, Set spawn-surface 24, Set spawn-radius 10, Set torches 1
+* The settings used to customize world generation, like Superflat presets.
 
 ### level-name
 * Default _false_
