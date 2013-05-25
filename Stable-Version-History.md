@@ -1,6 +1,6 @@
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
-* *[Compare](../compare/Alpha_1.2.2...master)*
+* *[Compare](../compare/Alpha_1.2.2...Alpha_1.3)*
 * Selectors
 * Multiworld system
 * RCON protocol
