@@ -1,5 +1,4 @@
 ## Alpha_1.3
-* Not Released!
 * [Check the entire list](../issues/98)
 * *[Compare](../compare/Alpha_1.2.2...master)*
 * Selectors
