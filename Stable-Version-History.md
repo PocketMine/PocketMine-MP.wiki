@@ -25,6 +25,7 @@
 * Autodetection of internal ticker
 * Command history support in Linux
 * Big packet sending
+* Smelting
 
 ## [Alpha_1.2.2](../tree/Alpha_1.2.2)
 * *[Compare](../compare/Alpha_1.2.1...Alpha_1.2.2)*
