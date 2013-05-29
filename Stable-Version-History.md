@@ -8,6 +8,8 @@
 * Better physics
 * Falling Sand & Gravel
 * Torches can be placed on top of Fences
+* Display correct time on console
+* Now it compiles correctly on MacOS
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
