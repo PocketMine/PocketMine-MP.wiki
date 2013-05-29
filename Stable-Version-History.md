@@ -10,6 +10,7 @@
 * Torches can be placed on top of Fences
 * Display correct time on console
 * Now it compiles correctly on MacOS
+* Hardcore mode
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
