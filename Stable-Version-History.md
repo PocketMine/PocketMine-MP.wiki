@@ -1,3 +1,14 @@
+## Alpha_1.3.1
+* _Not released_
+* *[Compare](../compare/Alpha_1.3...master)*
+* 0.7.0 compatibility update
+* Fixed client crashes
+* Better trees
+* Network & chunk sending improvements
+* Better physics
+* Falling Sand & Gravel
+* Torches can be placed on top of Fences
+
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
 * *[Compare](../compare/Alpha_1.2.2...Alpha_1.3)*
