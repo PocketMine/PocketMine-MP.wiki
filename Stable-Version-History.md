@@ -1,7 +1,7 @@
 ## Alpha_1.3.1
 * _Not released_
 * *[Compare](../compare/Alpha_1.3...master)*
-* 0.7.0 compatibility update
+* __0.7.0 compatibility update__
 * Fixed client crashes
 * Better trees
 * Network & chunk sending improvements
