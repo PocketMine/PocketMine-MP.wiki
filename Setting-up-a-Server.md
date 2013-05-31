@@ -64,7 +64,7 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 
 ### Step 0 - Dependencies
 
-_There are pre-built binaries for the Raspberry Pi using Raspbian. Download the latest [PHP_5.X.X_Raspbian_hard.tar](https://sourceforge.net/projects/pocketmine/files/builds/)
+__There are pre-built binaries for the Raspberry Pi using Raspbian. Download the latest [PHP_5.X.X_Raspbian_hard.tar](https://sourceforge.net/projects/pocketmine/files/builds/)__
 
 * You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
 
