@@ -12,6 +12,7 @@
 * Now it compiles correctly on MacOS & Android
 * Hardcore mode
 * New entity update system, less CPU usage
+* Performance improvements
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
