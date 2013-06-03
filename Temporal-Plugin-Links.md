@@ -2,6 +2,7 @@ While we're working on the plugin repository, here you have some great plugins.
 
 
 * **[WorldEditor](https://github.com/shoghicp/WorldEditor)**: A port of World Edit for PocketMine
+* **[SimpleSign](https://github.com/shoghicp/SimpleSign)**: Run commands and chat using signs.
 * **[Omattyao's plugins](http://www.minecraftforum.net/topic/1678429-pocketmine-mp-plugins-by-omattyao-renewal-signconsole/)**
  * **SignConsole**: Run commands with a sign
  * **PrivateAreaProtector**: Protects your private area from other players, so they can't place or break a block in that area.
