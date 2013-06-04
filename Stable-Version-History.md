@@ -14,6 +14,7 @@
 * New entity update system, less CPU usage
 * Performance improvements
 * Scheduled block updates (Plant growth, farming)
+* Survival maps
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
