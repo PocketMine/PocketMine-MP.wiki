@@ -13,6 +13,7 @@
 * Hardcore mode
 * New entity update system, less CPU usage
 * Performance improvements
+* Scheduled block updates (Plant growth, farming)
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
