@@ -15,6 +15,7 @@
 * Performance improvements
 * Scheduled block updates (Plant growth, farming)
 * Survival maps
+* Crafting!
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
