@@ -1,7 +1,7 @@
 ## Alpha_1.3.1
 * _Not released_
 * *[Compare](../compare/Alpha_1.3...master)*
-* __0.7.0 compatibility update__
+* __0.7.1 compatibility update__
 * Fixed client crashes
 * Better trees
 * Network & chunk sending improvements
@@ -16,6 +16,9 @@
 * Scheduled block updates (Plant growth, farming)
 * Survival maps
 * Crafting!
+* Spawn Eggs
+* Cake!
+* Buckets
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
