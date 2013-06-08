@@ -9,10 +9,10 @@ __All numbers are Big-endian__
 
 | Packet ID | Field Name | Type | Notes |
 | :---: | :--- | :--- | :--- |
-| __0x99__ | Action | byte | 0 start, 1 stop, 2 send, 3 ACK |
-| | Message ID | short | sent if _Action_ >= 2 |
-| | Message Index | short | starting from 0, sent if _Action_ >= 2 |
-| | Message Count | short | sent if _Action_ == 2 |
+| __0x99__ | Action | ubyte | 0 start, 1 stop, 2 send, 3 ACK |
+| | Message ID | ushort | sent if _Action_ >= 2 |
+| | Message Index | ubyte | starting from 0, sent if _Action_ >= 2 |
+| | Message Count | ubyte | sent if _Action_ == 2 |
 | | Data Length | short | sent if _Action_ == 2 |
 | | Data | byte array | __DEFLATE Data__, sent if _Action_ == 2 |
 
