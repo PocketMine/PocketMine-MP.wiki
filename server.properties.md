@@ -4,7 +4,7 @@ If you are going to edit server.properties it is important that you use the same
 
 
 As of the Development release [19aa4bd5](https://github.com/PocketMine/PocketMine-MP/commit/19aa4bd5274445a6c90cea6e4644dacfa8f19d56), you can set those options through the command line.
-Example: `./start.sh PocketMine-MP.php --port=19135 --max-players=15 --upnp-forwarding=on`
+Example: `./start.sh PocketMine-MP.php --port=19135 --max-players=15 --pvp=off`
 
 ## Server Properties
 
