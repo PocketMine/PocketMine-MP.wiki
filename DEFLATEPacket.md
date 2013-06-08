@@ -45,7 +45,7 @@ If you receive a packet that has been received, you can drop it. Keep in mind th
 
 #### Reordering packets
 * After the specified number of packets have been received for a given Message ID, they have to bereordered and joined. The packet with the lower Message Index will be the first, then the next one...
-* Then, you join all the data and INFLATE it (gzip DEFLATE). Then, parse it following the _DEFLATE Data_ structure, and send packets back to the party / handle them. You don't have to worry about lost packets, they will be handled seamlessly using the normal protocol.
+* Then, you join all the data and INFLATE it (raw DEFLATE). Then, parse it following the _DEFLATE Data_ structure, and send packets back to the party / handle them. You don't have to worry about lost packets, they will be handled seamlessly using the normal protocol.
 
 #### DEFLATE Data structure
 * Length short: (if length == 0xFFFF, stop)
