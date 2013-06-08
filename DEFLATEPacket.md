@@ -11,9 +11,9 @@ __All numbers are Big-endian__
 | :---: | :--- | :--- | :--- |
 | __0x99__ | Action | ubyte | 0 start, 1 stop, 2 send, 3 ACK |
 | | Message ID | ushort | sent if _Action_ >= 2 |
-| | Message Index | ubyte | starting from 0, sent if _Action_ >= 2 |
-| | Message Count | ubyte | sent if _Action_ == 2 |
-| | Data Length | short | sent if _Action_ == 2 |
+| | Message Index | ushort | starting from 0, sent if _Action_ >= 2 |
+| | Message Count | ushort | sent if _Action_ == 2 |
+| | Data Length | ushort | sent if _Action_ == 2 |
 | | Data | byte array | __DEFLATE Data__, sent if _Action_ == 2 |
 
 #### Handshake
