@@ -48,6 +48,8 @@ If you receive a packet that has been received, you can drop it. Keep in mind th
 * Then, you join all the data and INFLATE it (raw DEFLATE). Then, parse it following the _DEFLATE Data_ structure, and send packets back to the party / handle them. You don't have to worry about lost packets, they will be handled seamlessly using the normal protocol.
 
 #### DEFLATE Data structure
+__Max length 524280__
+
 * Length short: (if length == 0xFFFF, stop)
 * __sent if length != 0xFFFF:__
  * RAW Raknet Packet
