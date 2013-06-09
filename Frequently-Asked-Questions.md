@@ -24,8 +24,8 @@
 * Check the [TODO](./To-Do) for more information
 
 ## When connecting to a server, it says "Outdated Client"/"Outdated Server"!!
-* First cause: you've to update your Minecraft PE (currently 0.6.1)
-* Also, the server kicks you with this message (Mojang Limitation), so it could be because server white-listing / stop / etc...
+* First cause: you've to update your Minecraft: PE (currently 0.7.1)
+* Second cause: The server is outdated, check for updates.
 
 ## How do I import a Pocket Edition World Save/Map?
 * Get the level.dat, entities.dat and chunks.dat and drop these into the root of _worlds/_
