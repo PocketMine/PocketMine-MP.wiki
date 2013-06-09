@@ -7,7 +7,7 @@ __This tutorial will guide you through the PocketMine-MP installation steps for 
 
 *Notify [@PocketMine](https://twitter.com/PocketMine) if any file is down.*
 
-#### Installation instructions are available for ![](http://www.pocketmine.net/windows-icon.png) ![](http://www.pocketmine.net/apple-icon.png) ![](http://www.pocketmine.net/linux-icon.png) ![](http://www.pocketmine.net/android-icon.png)
+#### Installation instructions are available for ![](http://www.pocketmine.net/windows-icon.png) ![](http://www.pocketmine.net/apple-icon.png) ![](http://www.pocketmine.net/linux-icon.png) ![](http://www.pocketmine.net/raspberry-icon.png) ![](http://www.pocketmine.net/android-icon.png)
 
 
 ## ![](http://www.pocketmine.net/windows-icon.png) Windows
@@ -60,7 +60,7 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 
 ***
 
-## ![](http://www.pocketmine.net/linux-icon.png) Linux
+## ![](http://www.pocketmine.net/linux-icon.png) Linux / ![](http://www.pocketmine.net/raspberry-icon.png) Raspberry Pi
 
 ### Step 0 - Dependencies
 
