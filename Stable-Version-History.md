@@ -19,6 +19,8 @@
 * Spawn Eggs
 * Cake!
 * Buckets
+* Basic fire, Flint & Steel
+* Ore generator in Superflat
 
 ## Alpha_1.3
 * [Check the entire list](../issues/98)
