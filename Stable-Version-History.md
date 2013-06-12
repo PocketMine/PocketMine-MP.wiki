@@ -1,6 +1,5 @@
 ## Alpha_1.3.1
-* _Not released_
-* *[Compare](../compare/Alpha_1.3...master)*
+* *[Compare](../compare/Alpha_1.3...Alpha_1.3.1)*
 * __0.7.1 compatibility update__
 * Fixed client crashes
 * Better trees
