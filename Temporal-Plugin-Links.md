@@ -1,7 +1,7 @@
 While we're working on the plugin repository, here you have some great plugins.
 
-
 * **[WorldEditor](https://github.com/shoghicp/WorldEditor)**: A port of World Edit for PocketMine
+* **[SimpleAuth](https://github.com/shoghicp/SimpleAuth)**: Prevents people to impersonate an account, requering registration and login when connecting.
 * **[PocketMoney](http://www.minecraftforum.net/topic/1735205-pocketmine-mp-plugin-pocketmoney-economy-plugin/)**: PocketMoney is the PocketMine-MP plugin which provides your world with the economic system.
 * **[DemonKingz Plugins](http://www.minecraftforum.net/topic/1617577-pocketmine-mp-pluginslatest-antigriefcreative/)**
 * **[500 ISE plugins](http://www.minecraftforum.net/topic/1811354-500-internal-server-errors-plugins/)**
