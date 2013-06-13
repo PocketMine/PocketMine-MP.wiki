@@ -1,3 +1,8 @@
+## Alpha_1.3.2
+* __Not yet released__
+* *[Compare](../compare/Alpha_1.3.1...master)*
+* Fixed #386 Adding items use the correct item max stack size
+
 ## Alpha_1.3.1
 * *[Compare](../compare/Alpha_1.3...Alpha_1.3.1)*
 * __0.7.1 compatibility update__
