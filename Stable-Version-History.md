@@ -1,7 +1,7 @@
 ## Alpha_1.3.2
 * __Not yet released__
 * *[Compare](../compare/Alpha_1.3.1...master)*
-* Fixed massive lag spike on leaf decay
+* Fixed massive lag spike on leaf decay, then entity updates
 * Fixed #386 Adding items use the correct item max stack size
 * Packet count improved [removed chat lag/repetition]
 * Tweaked block break times
