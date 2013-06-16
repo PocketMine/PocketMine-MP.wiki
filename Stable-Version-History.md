@@ -1,5 +1,4 @@
 ## Alpha_1.3.2
-* __Not yet released__
 * *[Compare](../compare/Alpha_1.3.1...Alpha_1.3.2)*
 * Fixed massive lag spike on leaf decay, then entity updates
 * Fixed #386 Adding items use the correct item max stack size
