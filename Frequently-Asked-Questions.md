@@ -31,7 +31,7 @@
 * Second cause: The server is outdated, check for updates.
 
 ### How do I import a Pocket Edition World Save/Map?
-* Drop the filder into worlds/
+* Drop the folder into worlds/
 * Modify the [server.properties](server.properties) so the server loads the new world
 
 ### How do I install Plugins?
