@@ -17,4 +17,11 @@
 **Background**: South Korea <br>
 **Languages**: English, Korean <br>
 
+# williamtdr
+**Age**: Mid-Teen <br>
+**Main Languages**: PHP, ROBOTC <br>
+**Main Role**: Issues, and Minor Bugfixes <br>
+**Residence**: Bloomington, MN <br>
+**Languages**: English <br>
+**Servers**: LifeBoat Survival Games <br>
 
