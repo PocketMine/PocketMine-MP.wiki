@@ -1,5 +1,12 @@
 This page lists all the mailing lists related to PocketMine-MP, its users and its development.
 
+##PocketMine-MP Development Releases
+**pocketmine-dev-releases**
+
+Access: Public
+Email: pocketmine-dev-releases@googlegroups.com
+Web: https://groups.google.com/forum/#!forum/pocketmine-dev-releases
+
 ##PocketMine-MP Development Team
 **pocketmine-development**
 <br> <br>
