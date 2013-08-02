@@ -12,7 +12,7 @@ In this place you'll find information about __PocketMine-MP__, and more useful t
 * The [To Do list](wiki/To-Do), updated with the latest things to do.
 * The [server.properties](wiki/server.properties) file info page
 * A [Tutorial of Setting up the server](wiki/Setting-up-a-Server)
-
+* Default [server commands](wiki/Default-server-commands)
 
 
 ***
