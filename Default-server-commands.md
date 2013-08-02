@@ -11,7 +11,7 @@
 | defaultgamemode | survival, creative, adventure or view | Change default gamemode |
 | deop | \<player\> | Deop player |
 | difficulty | 0, 1, 2 or 3 | Change difficulty |
-| gamemode | 0, 1, 2, 3 | Change gamemode |
+| gamemode | 0, 1, 2, or 3 \<player\> | Change gamemode |
 | give | \<player\> \<item[:damage]\> [amount]| Give player items |
 | help | page or command name | Shows help |
 | kick | \<player\> \<reason\> | Kick player \<reason\> |
