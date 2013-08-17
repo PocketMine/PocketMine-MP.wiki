@@ -15,3 +15,4 @@ While we're working on the plugin repository, here you have some great plugins.
 * **[MultiServer](https://github.com/PocketMine/MultiServer)**: Break the limit of 4 servers in PocketMine-MP using this plugin!
 * **[SimpleWorlds](https://github.com/PocketMine/SimpleWorlds)**: Simple multiworld generator/loader.
 * **[SkyGridGenerator](https://github.com/shoghicp/SkyGridGenerator)**: SkyGrid Multiworld Level Generator
+* **[Kevin's Plugins](http://www.minecraftforum.net/topic/1943538-new-kevins-pocketmine-redstone-plugin-open-source-newest-redstone/)**
