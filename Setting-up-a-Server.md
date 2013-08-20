@@ -1,30 +1,49 @@
-***
+#### Choose your OS and follow the instructions to get started.
 
-__This tutorial will guide you through the PocketMine-MP installation steps for Windows, Mac and Linux__
-#### [Editing the server.properties](https://github.com/shoghicp/PocketMine-MP/wiki/server.properties)
-#### [How to Update the Server](#update)
+* [Windows](#windows)
+* [Linux](#linux) / [Raspberry Pi](#rpi)
+* [Mac](#mac)
+* [Android](#android)
 
+When you successfully installed the server check the [documentation](Documentation) for more information.
 
-*Notify [@PocketMine](https://twitter.com/PocketMine) if any file is down.*
-
-#### Installation instructions are available for ![](http://www.pocketmine.net/windows-icon.png) ![](http://www.pocketmine.net/apple-icon.png) ![](http://www.pocketmine.net/linux-icon.png) ![](http://www.pocketmine.net/raspberry-icon.png) ![](http://www.pocketmine.net/android-icon.png)
-
-
-## ![](http://www.pocketmine.net/windows-icon.png) Windows
+<a id="windows"/>
+## Instructions for ![](http://www.pocketmine.net/windows-icon.png) Windows
 ### Step 1
-* Download the __PocketMine-MP Auto Installer__
- * [Download Link](https://sourceforge.net/projects/pocketmine/files/windows/)
-* It will install PHP dependencies and the latest Stable release
+* Download and run the __PocketMine-MP Auto Installer__
+ * [Vista or newer](https://github.com/PocketMine/PocketMine-MP/releases/download/Alpha_1.3.3/pocketmine-mp_installer_alpha_1.3.3.exe)
+ * [XP](http://sourceforge.net/projects/pocketmine/files/windows/PocketMine-MP_Installer_0.8.exe/download) (The installer installs an old version of PocketMine-MP. You need to [manually update](Updating-the-server) to the latest version)
 
 ### Step 2
 * Run __"start.cmd"__, or start _"PocketMine-MP.php"_
 * Close it typing _"stop"_ in the Console
-* Edit the server.properties to suit your needs
-* Done!
+* Edit the [server.properties](server-properties) to suit your needs
 
-***
+<a id="linux"/><a id="rpi"/>
+## Instructions for ![](http://www.pocketmine.net/linux-icon.png) Linux / ![](http://www.pocketmine.net/raspberry-icon.png) Raspberry Pi
+### Step 0 - Dependencies
 
-## ![](http://www.pocketmine.net/apple-icon.png) MacOS
+__There are pre-built binaries for the Raspberry Pi using Raspbian. Download the latest [PHP_5.X.X_Raspbian_hard.tar](https://sourceforge.net/projects/pocketmine/files/builds/)__
+
+* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
+
+* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
+
+### Step 1
+* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
+* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_Alpha_1.3.3.sh`
+* Run it on the console `./PocketMine-MP_Installer_Alpha_1.3.3.sh`
+* The script will install everything into a folder, without affecting your current installation.
+* Wait until the script downloads, compiles and installs everything.
+
+### Step 2
+* Run `./start.sh`
+* The server starts and creates all default files
+* Close it typing _"stop"_ in the Console
+* Edit the [server.properties](server-properties) to suit your needs
+
+<a id="mac"/>
+## Instructions for ![](http://www.pocketmine.net/apple-icon.png) Mac
 
 A better tutorial for Mac has been made by _Sam Damon_, and its available in his blog:
 * [Setting up a PocketMine-MP Server on Mac](http://samdamonsblog.wordpress.com/minecraft/pocketmine-mp/)
@@ -43,7 +62,7 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 
 ### Step 3
 * Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
-* Then, chmod it to 0755
+* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_Alpha_1.3.3.sh`
 * If you're using pre-built binaries:
  * Place the _.tar_ contents on the PocketMine directory.
  * Run the installer with `-u`, example: `./PocketMine-MP_Installer_0.XX -u`
@@ -56,36 +75,11 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 * Type `./start.sh`
 * The server starts and creates all default files
 * Close it typing _"stop"_ in the Console
-* Edit the server.properties to suit your needs
+* Edit the [server.properties](server-properties) to suit your needs
 
-***
+<a id="android"/>
+## Instructions for ![](http://www.pocketmine.net/android-icon.png) Android
 
-## ![](http://www.pocketmine.net/linux-icon.png) Linux / ![](http://www.pocketmine.net/raspberry-icon.png) Raspberry Pi
-
-### Step 0 - Dependencies
-
-__There are pre-built binaries for the Raspberry Pi using Raspbian. Download the latest [PHP_5.X.X_Raspbian_hard.tar](https://sourceforge.net/projects/pocketmine/files/builds/)__
-
-* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
-
-* __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
-
-### Step 1
-* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
-* Then, chmod it to 0755
-* Run it on the console
-* The script will install everything into a folder, without affecting your current installation.
-* Wait until the script downloads, compiles and installs everything.
-
-### Step 2
-* Run `./start.sh`
-* The server starts and creates all default files
-* Close it typing _"stop"_ in the Console
-* Edit the server.properties to suit your needs
-
-***
-
-## ![](http://www.pocketmine.net/android-icon.png) Android
 __You must be rooted (or at least partial-rooted) and with a way to drop files and open a Terminal console.__ You may be able to run this without rooting, but you can't run binaries from the SD Card
 
 ### Step 1
@@ -101,29 +95,3 @@ __You must be rooted (or at least partial-rooted) and with a way to drop files a
 ### Step 4
 * Open the Terminal and go to that directory. Do `chmod 0755 bin/php`
 * Run `bin/php PocketMine-MP.php` in that folder from the terminal. The server should start. You can't use the start.sh script unless you modify it.
-
-***
-
-
-# <a id=update></a> How to Update the Server
-* New versions of the server get released, and you'll have to update.
-
-* If you are using the Auto Installer for Linux/Mac, you can use the flag `-u` so it does not recompile PHP again, updating only server files. Like `./<INSTALLER_NAME>.sh -u`
-
-
-### Step 0 _(optional)_
-* Make a backup of your files
-
-### Step 1
-* Delete the folder __"src"__.
-* This will ensure you get all the files correctly
-
-### Step 2
-* [Download the new version](http://www.pocketmine.net/)
-
-### Step 3
-* Extract the downloaded file and __overwrite__ all the files (no settings or data will be modified)
-
-### Step 4
-* Run the server to ensure it works correctly
-* It's also recommended to re-download or re-compile the PHP Installer that comes with PocketMine, it's updated frequently
