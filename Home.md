@@ -1,23 +1,13 @@
-![](http://www.pocketmine.net/favicon.png)
+### Welcome to the PocketMine-MP wiki. <img align="right" src="http://www.pocketmine.net/favicon.png"/>
 
-In this place you'll find information about __PocketMine-MP__, and more useful things.
+__PocketMine-MP__ is a server software for Minecraft PE (Pocket Edition).<br>It has a Plugin API that enables a developer to extend it and add new features, or change default ones. On this wiki you can find information and more useful things.
 
-### [Stable Version History](wiki/Stable-Version-History)
-### [Plugin Repository](http://plugins.pocketmine.net/)
-### [FAQ: Frequently Asked Questions](wiki/Frequently-Asked-Questions)
+### Current version
+* [Latest stable release](https://github.com/PocketMine/PocketMine-MP/releases) version 1.3.5
+* [Latest development release](https://github.com/PocketMine/PocketMine-MP/archive/master.zip) version 1.3.6
 
-# Documentation
-* [Plugin Support](wiki/Plugin-Support)
-* [Documentation](wiki/Documentation) on Plugin APIs
-* The [To Do list](wiki/To-Do), updated with the latest things to do.
-* The [server.properties](wiki/server.properties) file info page
-* A [Tutorial of Setting up the server](wiki/Setting-up-a-Server)
-* Default [server commands](wiki/Default-server-commands)
-
-
-***
-
-
-# Other Pages
-* List of [Third-Party Tools](wiki/Third-Party-Tools-and-Documentation)
-* List of [Mailing Lists] (wiki/Mailing-Lists)
+### Contact and Support
+* [@PocketMine](https://twitter.com/PocketMine) on twitter
+* [#pocketmine](http://webchat.freenode.net/?channels=pocketmine&uio=d4) for support @ irc.freenode.net
+* [#mcpedevs](http://webchat.freenode.net/?channels=mcpedevs&uio=d4) for development @ irc.freenode.net
+* Mailing list: [Discussion group](https://groups.google.com/forum/#!forum/pocketmine-user-discussion)
