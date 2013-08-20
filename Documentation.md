@@ -1,6 +1,9 @@
-## Introduction
-Documentations are frequently updated, maintained and revised by sekjun9878 - PocketMine Development Team.
-There is no 'Releases' of the server documentation. Because the server and the documentation is being frequently updated to suit new APIs, it is only reasonable to have only one branch of the documentation.
+## Server Documentation
+* [Server properties](server-properties)
+* [Server commands](Default-server-commands)
+* [Other important files](Other-important-files)
+* [Updating the server](Updating-the-server)
 
-## Links
-The documentations are developed and stored for public viewing on our [documentation](https://github.com/PocketMine/Documentation/wiki) repo.
+## API Documentation
+* [Plugin format](Plugin format)
+* [API Documentation](https://github.com/PocketMine/Documentation/wiki)
