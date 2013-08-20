@@ -11,7 +11,7 @@
 * This will ensure you get all the files correctly
 
 ### Step 2
-* Download the latest [Stable](https://github.com/PocketMine/PocketMine-MP/archive/Alpha_1.3.3.zip) or [Development](https://github.com/PocketMine/PocketMine-MP/archive/master.zip) version.
+* Download the latest [Stable](https://github.com/PocketMine/PocketMine-MP/releases) (Source code zip or tar.gz) or [Development](https://github.com/PocketMine/PocketMine-MP/archive/master.zip) version.
 
 ### Step 3
 * Extract the downloaded file and __overwrite__ all the files (no settings or data will be modified)
