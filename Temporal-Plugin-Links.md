@@ -2,7 +2,6 @@ While we're working on the plugin repository, here you have some great plugins.
 
 
 ### Featured plugins
-* **[Realms __for PocketMine__](https://github.com/PocketMine/PocketMine-Realms)**: Adds support for PocketMine Realms directly in-game.
 * **[WorldEditor](https://github.com/shoghicp/WorldEditor)**: A port of World Edit for PocketMine
 * **[SimpleAuth](https://github.com/shoghicp/SimpleAuth)**: Prevents people to impersonate an account, requering registration and login when connecting.
 * **[SimpleWorlds](https://github.com/PocketMine/SimpleWorlds)**: Simple multiworld generator/loader.
