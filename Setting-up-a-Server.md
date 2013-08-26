@@ -10,9 +10,13 @@ When you successfully installed the server check the [documentation](Documentati
 <a id="windows"/>
 ## Instructions for ![](http://www.pocketmine.net/windows-icon.png) Windows
 ### Step 1
-* Download and run the __PocketMine-MP Auto Installer__
- * [Vista or newer](https://github.com/PocketMine/PocketMine-MP/releases/download/Alpha_1.3.3/pocketmine-mp_installer_alpha_1.3.3.exe)
- * [XP](http://sourceforge.net/projects/pocketmine/files/windows/PocketMine-MP_Installer_0.8.exe/download) (The installer installs an old version of PocketMine-MP. You need to [manually update](Updating-the-server) to the latest version)
+#### Windows XP / 2003 Server
+* Download the [PHP 5.4 Binaries](https://sourceforge.net/projects/pocketmine/files/builds/PHP_5.4.19_x86_Windows.zip) compatible with Windows XP
+* Download the desired PocketMine-MP ZIP file
+* Extract the PHP archive and the PocketMine-MP archive in the same directory
+
+#### Windows Vista / 7 / 8 / 2008 Server / 2012 Server
+* Download and run the __PocketMine-MP Installer from the homepage__
 
 ### Step 2
 * Run __"start.cmd"__, or start _"PocketMine-MP.php"_
