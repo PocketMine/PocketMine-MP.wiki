@@ -34,9 +34,9 @@ __There are pre-built binaries for the Raspberry Pi using Raspbian. Download the
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
-* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
-* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_Alpha_1.3.3.sh`
-* Run it on the console `./PocketMine-MP_Installer_Alpha_1.3.3.sh`
+* Download the latest __Linux Installer__ from the homepage
+* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_XXXXX.sh`
+* Run it on the console `./PocketMine-MP_Installer_XXXXX.sh`
 * The script will install everything into a folder, without affecting your current installation.
 * Wait until the script downloads, compiles and installs everything.
 
@@ -66,10 +66,10 @@ A better tutorial for Mac has been made by _Sam Damon_, and its available in his
 
 ### Step 3
 * Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
-* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_Alpha_1.3.3.sh`
+* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_XXXXXX.sh`
 * If you're using pre-built binaries:
  * Place the _.tar_ contents on the PocketMine directory.
- * Run the installer with `-u`, example: `./PocketMine-MP_Installer_0.XX -u`
+ * Run the installer with `-u`, example: `./PocketMine-MP_Installer_XXXXXX -u`
  * That will download PocketMine-MP
 * If not:
  * Run the installer on the console
