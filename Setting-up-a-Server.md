@@ -27,7 +27,7 @@ When you successfully installed the server check the [documentation](Documentati
 ## Instructions for ![](http://www.pocketmine.net/linux-icon.png) Linux / ![](http://www.pocketmine.net/raspberry-icon.png) Raspberry Pi
 ### Step 0 - Dependencies
 
-__There are pre-built binaries for the Raspberry Pi using Raspbian. Download the latest [PHP_5.X.X_Raspbian_hard.tar](https://sourceforge.net/projects/pocketmine/files/builds/)__
+__There are pre-built binaries for the Raspberry Pi using hard float. Download the latest [PHP_5.X.X_RPi_hard_ARMv6zk.zip](https://sourceforge.net/projects/pocketmine/files/builds/)__
 
 * You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
 
@@ -90,7 +90,7 @@ __You must be rooted (or at least partial-rooted) and with a way to drop files a
 * Grab the stable or development release of [PocketMine-MP](http://www.pocketmine.net/) and place it into a folder in your computer.
 
 ### Step 2
-* Download the latest [PHP_5.X.X_Android.tar](https://sourceforge.net/projects/pocketmine/files/builds/) and extract it into the folder where you placed PocketMine-MP. The _bin/_ folder should be where _PocketMine-MP.php_ is.
+* Download the latest [PHP_5.X.X_Android_ARMv7.zip](https://sourceforge.net/projects/pocketmine/files/builds/) and extract it into the folder where you placed PocketMine-MP. The _bin/_ folder should be where _PocketMine-MP.php_ is.
 
 ### Step 3
 * Create a folder in your Android device under _/data/local_ being root.
