@@ -15,7 +15,6 @@ While we're working on the plugin repository, here you have some great plugins.
 * **[ljylooa's Plugins](http://www.minecraftforum.net/topic/1914947-)**
 * **[Junyi00's Plugins](http://www.minecraftforum.net/topic/1825120-)**
 * **[Hexdro's Plugins](http://www.minecraftforum.net/topic/1894788-)**
-* **[KevinWang's Plugins](http://www.minecraftforum.net/topic/1943538-)**
 * **[DemonKingz' Plugins](http://www.minecraftforum.net/topic/1617577-)**
 * **[kivifreak's Plugins](http://www.minecraftforum.net/topic/1627249-)**
 
