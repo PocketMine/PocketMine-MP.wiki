@@ -21,6 +21,5 @@ While we're working on the plugin repository, here you have some great plugins.
 ### Single plugins
 * **[MagicCarpet](https://github.com/shoghicp/MagicCarpet)**: Fly on a magic carpet of glass on any gamemode!
 * **[IRCChat](https://github.com/PocketMine/IRCChat)**: Connects IRC channels with PocketMine allowing for chat to be broadcasted to the server and back.
-* **[MultiServer](https://github.com/PocketMine/MultiServer)**: Break the limit of 4 servers in PocketMine-MP using this plugin!
 * **[SkyGridGenerator](https://github.com/shoghicp/SkyGridGenerator)**: SkyGrid Multiworld Level Generator
 * **[sekjun's Hunger Games](http://www.minecraftforum.net/topic/1899065-)**
