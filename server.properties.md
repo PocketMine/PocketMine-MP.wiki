@@ -29,7 +29,7 @@ Example: `./start.sh PocketMine-MP.php --port=19135 --max-players=15 --pvp=off`
 | __pvp__ | boolean | true | Enable PvP on the server, allowing players to damage each other directly. |
 | __server-ip__ | string | _blank_ | Set this if you want the server to bind to a particular IP. __It is strongly recommended that you leave server-ip blank!__ |
 | __server-port__ | integer (1-65534) | 19132 | Port that the server will listen on. Note that the client will only show servers on the range 19132-19135. __To be accesible over the internet, this port must be [forwarded](http://en.wikipedia.org/wiki/Port_forwarding) if the server is hosted in a network using [NAT](http://en.wikipedia.org/wiki/Network_address_translation) (If you have a home router/firewall).__ |
-| __server-usage__ | boolean | true | Sends anonymous usage data to PocketMine.net, including the release version, online users and OS (Win, Linux, Mac). These are shown [here](http://stats.pocketmine.net/). |
+| __send-usage__ | boolean | true | Sends anonymous usage data to PocketMine.net, including the release version, online users and OS (Win, Linux, Mac). These are shown [here](http://stats.pocketmine.net/). |
 | __spawn-animals__ | boolean | true | Determines if animals will be able to spawn. __Random spawns will be implemented in the future.__ |
 | __spawn-monsters__ | boolean | true | Determines if monsters will be able to spawn. __Random spawns will be implemented in the future.__ |
 | __spawn-protection__ | integer | 16 | Determines the radius of the spawn protection. Only OPs will be able to place/break blocks inside. _Note: Setting this to 0 will not disable spawn protection. 0 will protect the single block at the spawn point. You can disable this using -1 as the value._ |
