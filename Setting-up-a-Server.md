@@ -29,7 +29,7 @@ When you successfully installed the server check the [documentation](Documentati
 
 __There are pre-built binaries for the Raspberry Pi using hard float. Download the latest [PHP_5.X.X_RPi_hard_ARMv6zk.zip](https://sourceforge.net/projects/pocketmine/files/builds/)__
 
-* You'll have to install `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
+* You'll have to install `perl`, `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
 
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
