@@ -4,7 +4,7 @@ __PocketMine-MP__ is a server software for Minecraft PE (Pocket Edition).<br>It 
 
 ### Version Information
 * [Stable Releases](https://github.com/PocketMine/PocketMine-MP/releases)
-* [Code Names](Code-Names)
+* [Code Names](wiki/Code-Names)
 
 ### Contact and Support
 * [@PocketMine](https://twitter.com/PocketMine) on twitter
