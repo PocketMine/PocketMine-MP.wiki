@@ -2,7 +2,7 @@ Since PocketMine-Mp Alpha_1.3.11, each version will have its own code name. It i
 
 ### History
 
-| Version | Rōmaji | Japanese | Meaning | Japanese word | Minecraft block/item |
+| Version | Rōmaji | Japanese | Meaning |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Alpha_1.3.11** | Amai Beetroot | 甘いビートルート | Sweet Beetroot | Amai | Beetroot |
-| *Alpha_1.3.12* | Henteko Minecart | 変梃マインカート | Weird/Strange Minecart | Henteko | Minecart |
+| **Alpha_1.3.11** | Amai Beetroot | 甘いビートルート | Sweet Beetroot |
+| *Alpha_1.3.12* | Henteko Minecart | 変梃マインカート | Weird/Strange Minecart |
