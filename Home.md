@@ -2,9 +2,9 @@
 
 __PocketMine-MP__ is a server software for Minecraft PE (Pocket Edition).<br>It has a Plugin API that enables a developer to extend it and add new features, or change default ones. On this wiki you can find information and more useful things.
 
-### Current version
-* [Latest stable release](https://github.com/PocketMine/PocketMine-MP/releases) version 1.3.5
-* [Latest development release](https://github.com/PocketMine/PocketMine-MP/archive/master.zip) version 1.3.8
+### Version Information
+* [Stable Releases](https://github.com/PocketMine/PocketMine-MP/releases)
+* [Code Names](Code-Names)
 
 ### Contact and Support
 * [@PocketMine](https://twitter.com/PocketMine) on twitter
