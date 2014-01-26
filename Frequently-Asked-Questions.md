@@ -2,13 +2,8 @@
 * [Tutorial of Setting up the server](./Setting-up-a-Server)
 
 ### How do I connect to the server?
-* You'll have to use the complete _Minecraft: PE_ version on Android/iOS. __(Not the Demo)__
-* If the server is running on a machine in the same network, you can join it directly.
-* If it's on another network (like online), 
- * Ask the server owner to install the [PocketMine Realms plugin](https://github.com/PocketMine/PocketMine-Realms).
- * [Minecraft-PE-Proxy](https://github.com/brandon15811/Minecraft-PE-Proxy) by Brandon15811
- * [BlockLauncher](http://www.minecraftforum.net/topic/1675581-) for Android by zhuowei
- * [MCServer](https://github.com/C0deH4cker/MCServer) or Cydia repo http://Siris.myrepospace.com/ (only for jailbroken iDevices) by C0deH4cker
+* Tap *Play* -> *Edit* -> *External*, then fill the server details
+* If it is in your local network, you will find it highlighted on the play menu, without needing to add it. 
 
 ### Can other users connect to my server / Do I have to open ports? Do I have to configure port forwarding?
 * That depends on how do you want to use the server. If you want to use it in your local network (Wifi), you don't have to configure it.
