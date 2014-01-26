@@ -30,7 +30,7 @@ Protocol: UDP
 * Check the [TODO](./To-Do) for more information
 
 ### When connecting to a server, it says "Outdated Client"/"Outdated Server"!!
-* First cause: you've to update your Minecraft: PE (currently 0.7.2)
+* First cause: you've to update your Minecraft: PE
 * Second cause: The server is outdated, check for updates. [Updating the Server](Updating-the-server)
 
 ### How do I import a Pocket Edition World Save/Map?
