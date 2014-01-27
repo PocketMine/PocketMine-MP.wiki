@@ -22,6 +22,9 @@ Protocol: UDP
 ### Can PC Minecraft clients connect to this server?
 * No
 
+### Why do mobs don't spawn, or why do they do not move?
+* Mob AI is not implemented in PocketMine-Mp. We will implement it on the future.
+
 ### When I use start script, it gives me the error "Couldn't find PHP binary in PATH"
 * Follow the [Setting up a Server Tutorial](Setting-up-a-Server)
 
