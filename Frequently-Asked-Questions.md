@@ -25,7 +25,7 @@ Protocol: UDP
 ### When I use start script, it gives me the error "Couldn't find PHP binary in PATH"
 * Follow the [Setting up a Server Tutorial](Setting-up-a-Server)
 
-### I have a multithreaded server, how can I make PocketMine-MP use all the existing resources?
+### I have a server with multiple cores, how can I make PocketMine-MP use all the existing resources?
 * While PocketMine-MP uses several threads, all the game logic runs on the main thread. If you want to run several servers on one machine with multiple cores, or just one and you want to bind it to a specific core, you can use `taskset -c <cpu_number> ./start.sh`.
 
 ### Survival mode is incomplete!
