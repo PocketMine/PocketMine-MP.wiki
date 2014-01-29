@@ -37,3 +37,4 @@ Example: `./start.sh PocketMine-MP.php --port=19135 --max-players=15 --pvp=off`
 | __white-list__ | boolean | false | Enables or disables whitelisting. |
 | __upnp-forwarding__ | boolean | false | __Only available on Windows.__ Tries UPnP automatic port forwarding. |
 | __memory-limit__ | integer (plus unit suffix) | _128M_ | Maximum memory that the server will allocate. __The server won't work correctly with less than 128M__ |
+| __enable-advanced-cache__ | boolean | false | Enables advanced caching features on PocketMine-MP. This requires more memory than normal. |
