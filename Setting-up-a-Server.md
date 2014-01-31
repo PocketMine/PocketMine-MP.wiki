@@ -26,19 +26,13 @@ When you successfully installed the server check the [documentation](Documentati
 <a id="linux"/><a id="rpi"/>
 ## Instructions for ![](http://www.pocketmine.net/linux-icon.png) Linux / ![](http://www.pocketmine.net/raspberry-icon.png) Raspberry Pi
 ### Step 0 - Dependencies
-
-__There are pre-built binaries for the Raspberry Pi using hard float. Download the latest [PHP_5.X.X_RPi_hard_ARMv6zk.zip](https://sourceforge.net/projects/pocketmine/files/builds/)__
-
-* You'll have to install `perl`, `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. If you've issues during the extraction of GMP, install `bzip2`.
+* You may have to install `perl`, `gcc`, `make`, `automake`, `libtool`, `autoconf` and `m4`. If you want to compile from x86_64, you may have to install `gcc-multilib`. Try doing the __Step 1__ first to see if you need them.
 
 * __![](http://shoghicp.github.com/PocketMine-MP/debian-icon.png) Debian__ _(Ubuntu, Linux Mint, Raspbian and [others](http://en.wikipedia.org/wiki/List_of_distributions_based_on_Debian#Debian-based))_ users can install these dependencies running this as __root__: `apt-get -f -y install && apt-get -y install m4 automake autoconf make gcc libtool`
 
 ### Step 1
-* Download the latest __Linux Installer__ from the homepage
-* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_XXXXX.sh`
-* Run it on the console `./PocketMine-MP_Installer_XXXXX.sh`
-* The script will install everything into a folder, without affecting your current installation.
-* Wait until the script downloads, compiles and installs everything.
+* `curl -sL http://cdn.pocketmine.net/installer.sh | bash -s -`
+* If the above does not work, use `wget -q -O - http://cdn.pocketmine.net/installer.sh | bash -s -`
 
 ### Step 2
 * Run `./start.sh`
@@ -49,31 +43,10 @@ __There are pre-built binaries for the Raspberry Pi using hard float. Download t
 <a id="mac"/>
 ## Instructions for ![](http://www.pocketmine.net/apple-icon.png) Mac
 
-A better tutorial for Mac has been made by _Sam Damon_, and its available in his blog:
-* [Setting up a PocketMine-MP Server on Mac](http://samdamonsblog.wordpress.com/minecraft/pocketmine-mp/)
-
-### Step 0
-* You can use pre-built binaries. Download the latest _[PHP5.X.X_x86_MacOS.tar](https://sourceforge.net/projects/pocketmine/files/builds/)_ and skip to __Step 3__
 
 ### Step 1
-* Install [MacPorts](http://www.macports.org/) by using the [PKG Installer](http://www.macports.org/install.php#pkg) for MacPorts(Recommended)
-* Use alternative methods to install MacPorts(Advanced)
-
-### Step 2
 * Open the __[Terminal](http://www.ehow.com/how_8308841_open-macbook-terminal.html)__
-* Install these packages using MacPorts: `wget` `gcc` `make` `automake` `autoconf` `m4` `libtool`
-* Install a packet using `sudo port install PACKAGE`
-
-### Step 3
-* Download the [Automatic Installer](https://sourceforge.net/projects/pocketmine/files/linux/)
-* Then, chmod it to 0755 `chmod 0755 PocketMine-MP_Installer_XXXXXX.sh`
-* If you're using pre-built binaries:
- * Place the _.tar_ contents on the PocketMine directory.
- * Run the installer with `-u`, example: `./PocketMine-MP_Installer_XXXXXX -u`
- * That will download PocketMine-MP
-* If not:
- * Run the installer on the console
- * That should download PocketMine, compile PHP 5 and configure it to run.
+* Run `curl -sL http://cdn.pocketmine.net/installer.sh | bash -s - -v master`
 
 ### Step 4
 * Type `./start.sh`
@@ -98,4 +71,5 @@ __You must be rooted (or at least partial-rooted) and with a way to drop files a
 
 ### Step 4
 * Open the Terminal and go to that directory. Do `chmod 0755 bin/php`
+* Go to the place where you want to install PocketMine-MP (using `cd`)
 * Run `bin/php PocketMine-MP.php` in that folder from the terminal. The server should start. You can't use the start.sh script unless you modify it.
