@@ -1,4 +1,4 @@
-Since PocketMine-MP Alpha_1.3.11, each version will have its own code name. It is composed of a Japanese word and a Minecraft block or item. These themes were decided in a public poll.
+Since PocketMine-MP Alpha_1.3.11, each big version (1.4, 1.5) will have its own code name. It is composed of a Japanese word and a Minecraft block or item. These themes were decided in a public poll.
 
 ### History
 
