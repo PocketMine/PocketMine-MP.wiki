@@ -4,6 +4,7 @@
 * [Linux](#linux) / [Raspberry Pi](#rpi)
 * [Mac](#mac)
 * [Android](#android)
+* [iOS](#ios)
 
 When you successfully installed the server check the [documentation](Documentation) for more information.
 
@@ -73,3 +74,17 @@ __You must be rooted (or at least partial-rooted) and with a way to drop files a
 * Open the Terminal and go to that directory. Do `chmod 0755 bin/php`
 * Go to the place where you want to install PocketMine-MP (using `cd`)
 * Run `bin/php PocketMine-MP.php` in that folder from the terminal. The server should start. You can't use the start.sh script unless you modify it.
+
+<a id="ios"/>
+## Instructions for ![](http://www.pocketmine.net/apple-icon.png) iOS
+
+__Your device must be jailbroken in order to run the server.__
+
+### Step 1
+* Add `http://cydia.pocketmine.net` to your Cydia sources
+* Install `PHP 5.5 for PocketMine-MP`
+
+### Step 2
+* Start the server with `/var/mobile/Media/PocketMine-MP/start.sh`
+
+PocketMine-MP is now installed in `/var/mobile/Media/PocketMine-MP/`.
