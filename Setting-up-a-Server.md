@@ -85,6 +85,10 @@ __Your device must be jailbroken in order to run the server.__
 * Install `PHP 5.5 for PocketMine-MP`
 
 ### Step 2
-* Start the server with `/var/mobile/Media/PocketMine-MP/start.sh`
+* Install MobileTerminal or OpenSSH
+* Start the Terminal app or connect with SSH to your device
+* Now you can run the server with `/var/mobile/Media/PocketMine-MP/start.sh`
 
-PocketMine-MP is now installed in `/var/mobile/Media/PocketMine-MP/`.
+__Note: When you close the terminal session the server will also stop running. Use `screen` to keep it running in the background.__
+
+PocketMine-MP is installed in `/var/mobile/Media/PocketMine-MP/`.
