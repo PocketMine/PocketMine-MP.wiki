@@ -1,6 +1,6 @@
 ### PocketMine-MP related
 * [www.pocketmine.net](http://www.pocketmine.net/)
-* [realms.pocketmine.net](http://realms.pocketmine.net/): Information on how to connect to PocketMine Realms
+* [pocketmine.readthedocs.org](http://pocketmine-mp.readthedocs.org/): PocketMine-MP documentation
 * [stats.pocketmine.net](http://stats.pocketmine.net/): Global Anonymous Statistics
 * [PocketMine Realms Plugin](https://github.com/PocketMine/PocketMine-Realms)
 
