@@ -1,8 +1,8 @@
 ### PocketMine-MP related
 * [www.pocketmine.net](http://www.pocketmine.net/)
+* [forums.pocketmine.net](http://forums.pocketmine.net/forums)
 * [pocketmine.readthedocs.org](http://pocketmine-mp.readthedocs.org/): PocketMine-MP documentation
 * [stats.pocketmine.net](http://stats.pocketmine.net/): Global Anonymous Statistics
-* [PocketMine Realms Plugin](https://github.com/PocketMine/PocketMine-Realms)
 
 ### Tools
 * [Minecraft-PE-Proxy](https://github.com/brandon15811/Minecraft-PE-Proxy): Proxy to allow devices in your local network join online servers using node.js. By brandon15811
