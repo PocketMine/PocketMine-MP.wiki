@@ -1,6 +1,6 @@
 ### Welcome to the PocketMine-MP wiki. <img align="right" src="http://www.pocketmine.net/favicon.png"/>
 
-__PocketMine-MP__ is a server software for Minecraft PE (Pocket Edition).<br>It has a Plugin API that enables a developer to extend it and add new features, or change default ones. On this wiki you can find information and more useful things.
+__PocketMine-MP__ is a server software for Minecraft PE (Pocket Edition).<br>It has a Plugin API that enables a developer to extend it and add new features, or change default ones. On this wiki you can find information and more useful things. Also make sure to check the latest PocketMine-MP documentation on [pocketmine-mp.readthedocs.org](http://pocketmine-mp.readthedocs.org).
 
 ### Version Information
 * [Stable Releases](https://github.com/PocketMine/PocketMine-MP/releases)
